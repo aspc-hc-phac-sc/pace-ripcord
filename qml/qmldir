@@ -1,0 +1,12 @@
+module qml
+Main 1.0 Main.qml
+ProductTypeToggle 1.0 ProductTypeToggle.qml
+PaceDialog 1.0 PaceDialog.qml
+DafDialog 1.0 DafDialog.qml
+DeleteConfirmDialog 1.0 DeleteConfirmDialog.qml
+SaveWarningDialog 1.0 SaveWarningDialog.qml
+ContactDialog 1.0 ContactDialog.qml
+ImageViewport 1.0 ImageViewport.qml
+SidePanel 1.0 SidePanel.qml
+PaceCancelDialog 1.0 PaceCancelDialog.qml
+LogConsole 1.0 LogConsole.qml

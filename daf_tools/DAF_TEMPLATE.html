@@ -1,0 +1,2158 @@
+<html><head>
+    <title>Online TVPA Inspection / Inspection sur ligne de LTPV</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+
+    
+        
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    <!-- main landing page -->
+    
+    
+    
+
+    <!-- 2026 Forms -->
+    
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <!-- 2025 Forms -->
+    
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+        
+    
+    
+    
+    
+    <!-- 2024 Forms -->
+    
+        
+    
+    
+    
+
+    
+        
+    
+    
+    
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    <!-- 2023 Forms -->
+    
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+        
+    
+    
+    
+
+    
+        
+    
+    
+    
+
+    
+        
+    
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+    
+    
+
+    
+    
+        
+    
+    
+
+    
+    
+    
+    
+
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    <!-- 2022 forms -->    
+    
+    
+    
+    
+    
+    
+        
+    
+    
+    
+    
+    
+        
+
+    
+    
+        
+    
+    
+    
+    
+    
+        
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <!-- 2021 forms -->
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        
+    
+                
+<style>
+
+.baseContstainer {
+    position: relative;
+    /* display: grid; */
+    padding-top: 80px;
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+.gridElement {
+    width: 100%;
+}
+
+.optionSegment {
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    /* min-width: 300px; */
+}
+
+.textSegment {
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    /* min-width: 300px; */
+}
+
+.signatureSegment {
+    border: 1px solid black;
+    height: 100px;
+    width: 100%;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    min-width: 300px;
+}
+
+.textBlockedElement {
+    position:relative;
+}
+
+.packContainer .textSegment {
+    width: 100%;
+    min-width: 100px;
+}
+
+.packContainer .optionSegment {
+    width: 100%;
+    min-width: 100px;
+}
+
+.commentsSegment {
+    resize: vertical;
+    width: 100%;
+    height: 120px;
+    min-width: 300px;
+}
+
+
+.formContainerSingle {
+    row-gap: 0px;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "header";
+}
+
+.formContainerDouble {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px 30px;
+    row-gap: 0px;
+    grid-template-areas: "header header";
+}
+
+.formContainerTriple {
+    display: grid;
+    position: relative;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0px 30px;
+    row-gap: 0px;
+    grid-template-areas: "header header header";
+}
+
+.formContainerQuad {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* grid-auto-flow: row; */
+    /* column-count: 3; */
+    /* grid-auto-flow: column; */
+    gap: 0px 10px;
+    row-gap: 0px;
+    column-fill: auto;
+    grid-template-areas: "header header header header";
+}
+
+.TCIMSAssessmentContainer {
+    position: relative;
+    display: grid;
+    grid-template-columns: 0.6fr 0.4fr 0.5fr 0.5fr 0.4fr 1fr;
+    gap: 0px 10px;
+    column-fill: auto;
+}
+
+
+textarea {
+    resize: vertical;
+}
+
+#root {
+    max-width: 900px;
+    min-width: 700px;
+    margin: 0  auto;
+}
+
+.gridElement {
+}
+
+.gridHeading {
+    grid-area: header;
+    margin:0px;
+    margin-top:5px;
+    margin-bottom:0px;
+}
+
+.checkboxElement {
+    //padding-top: 4px;
+    padding-right: 20px;
+    padding-bottom: 4px;
+    display: flex;
+    width: 90%;
+    align-content: flex-end;
+    justify-content: flex-end;
+    flex-direction: row-reverse;
+}
+
+.regContainer {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom:10px;
+    padding: 10px;
+    border-style: solid;
+}
+
+.regContainer .headingElement {
+    font-size: 15px;
+    margin: 0px;
+    padding-right: 10px;
+}
+
+.regboxElement {
+    // padding-top: 4px;
+    // padding-bottom: 4px;
+    padding-right:10px;
+    padding-bottom:4px;
+    display: flex;
+    width: auto;
+    align-content: flex-end;
+    justify-content: flex-end;
+    flex-direction: row-reverse;
+}
+
+.checkNode {
+    // align-content:left;
+    // padding-right: 10px;
+    position:relative;
+}
+
+.checkNodeBlocker {
+    z-index:1;
+    position: absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    height: 100%;
+}
+
+.greyBlocked {
+    z-index: 2;
+    display:block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #d3d3d355;
+}
+
+.highlighted .checknode {
+    background-color: yellow;
+}
+
+.highlighted select {
+    background-color: yellow;
+}
+
+.highlighted textarea {
+    background-color: yellow;
+}
+
+.highlighted input {
+    background-color: yellow;
+}
+
+.highlighted textarea {
+    background-color: yellow;
+}
+
+.hidden {
+    display: none;
+}
+
+.visible{
+    /* display: block; */
+}
+
+.packContainer {
+    max-width:900px;
+    margin: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    position: relative;
+}
+
+.buttonElement {
+    margin-top: 10px;
+    height: 30px;
+}
+
+.deleteButton {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    display: none;
+}
+
+
+.grey1 {
+    background-color: #d3d3d3;
+}
+
+.grey2 {
+    background-color: #a9a9a9;
+}
+
+.topPadding {
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+.regNode {
+    visibility: hidden;
+    width: 600px;
+    background-color: white;
+    color: black;
+    border-radius: 3px;
+    padding: 10px;
+
+    position: absolute;
+    z-index:0;
+
+    bottom: 100%;
+    left: 50%;
+    margin-left: -300px;
+    margin-bottom: 20px;
+
+    border-style: solid;
+}
+
+.assessment {
+    transition: height 2s;
+    border-style: solid;
+    margin-top: 10px;
+    padding: 5px;
+}
+
+.assessment .TCIMSAssessmentSection:hover .regNode {
+    visibility: visible;
+}
+
+.checkboxElement:hover .regNode {
+    visibility: visible;
+}
+
+.textElement:hover .regNode {
+    visibility: visible;
+}
+
+.headingElement:hover .regNode {
+    visibility: visible;
+}
+
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: calc(100% - 100px); /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modalContent {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border-style: solid;
+  border: 1px solid #888;
+  width: 500px;
+}
+
+.wide {
+    width: 650px;
+}
+
+.navbar {
+  background-color: #333;
+  /* overflow: hidden; */
+  position: fixed;
+  top: 0;
+  width: 100%;
+  max-width: 900px;
+  min-width: 700px;
+  z-index: 10;
+}
+
+.navbar .navButton {
+    position: relative;
+    float: left;
+    background-color: #333;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 0;
+    border: none;
+    background: none;
+}
+
+.navbar .navButtonButton {
+    color: #f2f2f2;
+    padding: 14px 14px;
+    margin: 0px;
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: none;
+    display:block;
+}
+
+.navbar .navButtonButton:hover {
+    color: black;
+}
+
+.navbar .navButton:hover {
+    background-color: #ddd;
+    color: black;
+    border: none;
+}
+
+.navButton input{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.width100 {
+    width:100%;
+}
+
+.navbar .dropDown {
+    position: relative;
+    display: inline-block;
+    float: left;
+    background-color: #333;
+    display: block;
+    text-align: center;
+    text-decoration: none;
+    font-size: 17px;
+    padding: 0;
+    border: none;
+    background: none;
+    margin:0;
+    list-style-type: none;
+}
+
+.navbar .dropDownContent {
+    display: none;
+}
+
+
+.dropDown:hover .dropDownContent {
+    background-color: #333;
+    position: absolute;
+    top:43px;
+    width:100%;
+    display: block;
+}
+
+
+.dropDown .dropDownButton {
+    width:100%;
+    display: block;
+}
+
+body {
+    margin:0px;
+}
+
+
+.signaturePad--body {
+    margin-top:10px;
+    border: 1px solid #f4f4f4;
+}
+
+
+.signaturePad--footer {
+  color: #C3C3C3;
+  text-align: center;
+  font-size: 1.2em;
+  margin-top: 8px;
+}
+
+.signaturePad--actions {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  margin-top: 8px;
+}
+
+.footer {
+    padding: 10px;
+    margin-top: 20px;
+    // background-color: #d3d3d3;
+    text-align: center;
+}
+
+.modalInput {
+    margin-left: 10px;
+    // float: left;
+}
+
+.modalContainer {
+    margin-bottom: 10px;
+}
+
+.boxedContainer {
+    padding: 10px;
+    margin-bottom:5px;
+    border-style: solid;
+    page-break-inside: auto;
+}
+
+.bigBoldButtonText {
+    font-size: large;
+    font-weight: bold;
+    color: blue;
+    height: 40px;
+    width:100%
+}
+
+.centered {
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+.section {
+    text-align: right;
+    width:100%
+}
+
+.regulation {
+    text-align: left;
+}
+
+.act {
+    text-align: center;
+}
+
+.container label{
+    width: 100%
+}
+
+.exportTable {
+    border:1px;
+    border-collapse:collapse;
+}
+
+.exportTable tr td{
+    border:1px solid black;
+    border-collapse:collapse;
+}
+
+.lightPink{
+    background-color:#FFEDEC;
+}
+
+.lightBlue{
+    background-color:#E7F5FE;
+}
+
+.lightGreen{
+    background-color:#E9FFEC;
+}
+
+@media print {
+    .boxedContainer {
+        padding: 0px;
+        margin-bottom:5px;
+        border-style: none;
+    }
+    .dontBreak {
+        page-break-inside: avoid;
+        position: relative;
+    }
+    .newPage {
+        page-break-before: always;
+        position: relative;
+    }
+    .remote {
+        position: relative;
+    }
+    .navbar {
+        display: none;
+    }
+    .footer {
+        display: none;
+    }
+    .buttonElement {
+        display: none;
+    }
+}
+ 
+.formContainerTriple {
+    padding-right: 10px;
+}
+
+.formContainerSingle {
+    padding-right: 10px;
+}
+
+.formContainerDouble {
+    padding-right: 10px;
+}
+
+.formContainerQuad {
+    padding-right: 10px;
+}
+
+.smallBoldButtonText {
+    font-size: large;
+    font-weight: bold;
+    color: blue;
+    height: 40px;
+}
+
+.centering {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 10px;
+}
+.width400 {
+    width:200px;
+    height: 40px;
+    margin: 0 20px;
+    font-size: large;
+}
+
+
+.width400x {
+    width:500px;
+    height: 40px;
+    margin: 0 20px;
+    font-size: large;
+}
+
+.autocomplete { 
+    width: 400px;
+    margin: 0 auto;
+}
+
+.autocomplete-items {
+    position:absolute;
+    border: 1px solid #d4d4d4;
+    border-bottom: none;
+    border-top: non;
+    z-index: 99;
+    max-width: 900px;
+    // max-width: 200px;
+    max-height: 1200px;
+    overflow: hidden;
+    margin: 0 auto;
+}
+
+.autocomplete-items div {
+  padding: 10px;
+  cursor: pointer;
+  background-color: #fff; 
+  border-bottom: 1px solid #d4d4d4; 
+}
+
+.autocomplete-items div:hover {
+  background-color: #e9e9e9; 
+}
+
+.autocomplete-active {
+  background-color: DodgerBlue !important; 
+  color: #ffffff; 
+}
+
+</style></head>
+<head></head><body onload="" ondrop="FORMAPP.dropHandler(event)"><button onclick="let translateables = document.querySelectorAll(&quot;.translation&quot;); for (const element of translateables){ element.innerHTML = element.getAttribute(&quot;en&quot;);}">English</button><button onclick="let translateables = document.querySelectorAll(&quot;.translation&quot;); for (const element of translateables){ element.innerHTML = element.getAttribute(&quot;fr&quot;);}">Français</button>
+    <div id="root" class="baseContainer visible nohighlight" value="undefined" style="margin-top: 0px;"><div id="frontMatter" class="containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight" value="undefined"><div id="headingcontainer" class="container gridHeading headingElement formTitle visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="VPPR and Online Part IV Website Inspection Report (v1.8.8.15 2026-06-23)" fr="Rapport d'inspection RPPV et Partie IV sur ligne de site Web (v1.8.8.15 2026-06-23)">VPPR and Online Part IV Website Inspection Report (v1.8.8.15 2026-06-23)</h2></div><div id="headingImagecontainer" class="imageElement container gridElement float:left;width:220px;padding:5px visible nohighlight"><div><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAyMTMgMjAiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaW5ZTWluIG1lZXQiPg0KPCEtLSBXZWIgRXhwZXJpZW5jZSBUb29sa2l0IChXRVQpIC8gQm/DrnRlIMOgIG91dGlscyBkZSBsJ2V4cMOpcmllbmNlIFdlYiAoQk9FVykNCndldC1ib2V3LmdpdGh1Yi5pby93ZXQtYm9ldy9MaWNlbnNlLWVuLmh0bWwgLyB3ZXQtYm9ldy5naXRodWIuaW8vd2V0LWJvZXcvTGljZW5jZS1mci5odG1sICAtLT4NCgk8ZGVmcz4NCgkJPHN0eWxlIHR5cGU9InRleHQvY3NzIj4NCgkJCS5maXBfdGV4dCB7ZmlsbDojMDAwO30uZmlwX2ZsYWcge2ZpbGw6I0YwMDt9DQoJCTwvc3R5bGU+DQoJPC9kZWZzPg0KCTxnIGlkPSJzaWciIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0yLC0yKSI+DQoJCTxwYXRoIGNsYXNzPSJmaXBfZmxhZyIgZD0iTSA0MS41LDIxLjggSCAzMS42IFYgMi4yIGggOS45IHYgMTkuNiBsIDAsMCB6IE0gMjEuOCwzLjcgYyAwLDAgLTEuMiwyLjQgLTEuNCwyLjYgLTAuMiwwLjMgLTAuMywwLjMgLTAuNiwwLjIgLTAuMywtMC4yIC0xLjMsLTAuNyAtMS4zLC0wLjcgMCwwIDAuOSwzLjkgMC45LDQuMiAwLjEsMC4zIC0wLjIsMC42IC0wLjYsMC4zIC0wLjEsLTAuMSAtMS44LC0yIC0xLjgsLTIgMCwwIC0wLjQsMC45IC0wLjUsMS4xIC0wLjEsMC4yIC0wLjIsMC4zIC0wLjQsMC4yIC0wLjMsLTAuMSAtMS45LC0wLjQgLTEuOSwtMC40IDAsMCAwLjYsMS45IDAuNywyLjIgMC4xLDAuMiAwLjIsMC40IC0wLjIsMC42IGwgLTAuNiwwLjIgYyAwLDAgMy4zLDIuOSAzLjQsMyAwLjIsMC4yIDAuMywwLjIgMC4yLDAuNyAtMC4yLDAuNSAtMC4zLDEuMSAtMC4zLDEuMSAwLDAgMy4xLC0wLjcgMy40LC0wLjcgMC4zLDAgMC42LDAuMSAwLjYsMC40IDAsMC4zIC0wLjIsMy43IC0wLjIsMy43IGggMSBjIDAsMCAtMC4yLC0zLjMgLTAuMiwtMy43IDAsLTAuMyAwLjMsLTAuNCAwLjYsLTAuNCAwLjMsMC4xIDMuNCwwLjcgMy40LDAuNyAwLDAgLTAuMiwtMC43IC0wLjMsLTEuMSAtMC4yLC0wLjUgMCwtMC42IDAuMiwtMC43IDAuMSwtMC4xIDMuNCwtMyAzLjQsLTMgTCAyOC43LDEyIGMgLTAuMywtMC4yIC0wLjIsLTAuNCAtMC4yLC0wLjYgMC4xLC0wLjIgMC43LC0yLjIgMC43LC0yLjIgMCwwIC0xLjYsMC4zIC0xLjksMC40IEMgMjcuMSw5LjcgMjcsOS41IDI2LjksOS40IDI2LjgsOS4yIDI2LjQsOC4zIDI2LjQsOC4zIGMgMCwwIC0xLjcsMiAtMS44LDIgLTAuMywwLjIgLTAuNywwIC0wLjYsLTAuMyAwLC0wLjMgMC45LC00LjIgMC45LC00LjIgMCwwIC0xLDAuNiAtMS4zLDAuNyBDIDIzLjQsNi43IDIzLjIsNi43IDIzLDYuMyAyMyw2IDIxLjgsMy43IDIxLjgsMy43IGwgMCwwIHogTSAxMS45LDIxLjggViAyLjIgSCAyIHYgMTkuNiBoIDkuOSBsIDAsMCB6Ii8+DQoJCTxwYXRoIGNsYXNzPSJmaXBfdGV4dCIgZD0iTSA2NiwxMC4yIEggNjUuMSBMIDY0LjksOS4zIGMgLTAuOCwwLjkgLTEuNCwxLjEgLTIuNCwxLjEgLTIuNCwwIC0zLjgsLTEuOSAtMy44LC00LjIgQyA1OC42LDMuOSA2MCwyIDYyLjQsMiBjIDEuOCwwIDMuMiwwLjkgMy40LDIuNyBIIDY0LjQgQyA2NC4zLDMuNiA2My4zLDMuMSA2Mi4zLDMuMSBjIC0xLjcsMCAtMi40LDEuNSAtMi40LDMuMSAwLDEuNSAwLjcsMy4xIDIuNCwzLjEgMS40LDAgMi4yLC0wLjggMi4zLC0yLjIgSCA2Mi41IFYgNiBIIDY2IHYgNC4yIHogbSAxLjEsLTIuOSBjIDAsLTEuOCAxLjEsLTMuMSAyLjksLTMuMSAxLjgsMCAyLjksMS4zIDIuOSwzLjEgMCwxLjggLTEuMSwzLjEgLTIuOSwzLjEgLTEuOCwwIC0yLjksLTEuMyAtMi45LC0zLjEgeiBtIDQuNSwwIGMgMCwtMSAtMC41LC0yIC0xLjcsLTIgLTEuMiwwIC0xLjcsMSAtMS43LDIgMCwxIDAuNSwyLjEgMS43LDIuMSAxLjIsMCAxLjcsLTEuMSAxLjcsLTIuMSB6IG0gMS44LC0yLjkgaCAxLjQgbCAxLjUsNC41IDAsMCAxLjQsLTQuNSBIIDc5IGwgLTIsNS44IEggNzUuNiBMIDczLjQsNC40IHogbSA3LjQsMy4yIGMgMCwwLjkgMC41LDEuNyAxLjYsMS43IDAuNywwIDEuMiwtMC4zIDEuNCwtMSBIIDg1IGMgLTAuMywxLjMgLTEuNCwyIC0yLjYsMiAtMS44LDAgLTIuOCwtMS4zIC0yLjgsLTMuMSAwLC0xLjcgMS4xLC0zLjEgMi44LC0zLjEgMS44LDAgMywxLjcgMi43LDMuNCBoIC00LjMgdiAwLjEgeiBtIDMsLTAuOCBDIDgzLjgsNiA4My4yLDUuMyA4Mi4zLDUuMyA4MS40LDUuMyA4MC44LDYgODAuOCw2LjggaCAzIHogbSAyLjMsLTIuNCBoIDEuMiB2IDEuMSBsIDAsMCBjIDAuMSwtMC42IDAuOSwtMS4zIDEuNywtMS4zIDAuMywwIDAuNCwwIDAuNSwwIHYgMS4yIGMgLTAuMiwwIC0wLjQsLTAuMSAtMC42LC0wLjEgLTAuOSwwIC0xLjYsMC43IC0xLjYsMiB2IDIuOCBIIDg2IFYgNC40IGggMC4xIHogbSA0LjIsMCBoIDEuMiB2IDAuOSBsIDAsMCBjIDAuNCwtMC42IDEsLTEgMS44LC0xIDEuMywwIDIuMSwwLjcgMi4xLDIgdiA0IEggOTQuMSBWIDYuNiBDIDk0LjEsNS43IDkzLjcsNS4zIDkzLDUuMyA5Mi4xLDUuMyA5MS42LDYgOTEuNiw2LjggdiAzLjQgSCA5MC4zIFYgNC40IHogbSA2LjQsMCBoIDEuMiB2IDAuOCBsIDAsMCBjIDAuNCwtMC42IDAuOSwtMSAxLjgsLTEgMC43LDAgMS40LDAuMyAxLjYsMSAwLjQsLTAuNiAxLC0xIDEuOCwtMSAxLjIsMCAxLjksMC41IDEuOSwyIHYgNCBoIC0xLjMgViA2LjggYyAwLC0wLjkgLTAuMSwtMS42IC0xLjEsLTEuNiAtMC45LDAgLTEuMiwwLjYgLTEuMiwxLjYgdiAzLjQgaCAtMS4zIFYgNi41IGMgMCwtMC44IC0wLjIsLTEuMiAtMSwtMS4yIC0wLjcsMCAtMS4zLDAuNSAtMS4zLDEuNSB2IDMuNSBIIDk2LjUgViA0LjQgaCAwLjIgeiBtIDEwLjgsMy4yIGMgMCwwLjkgMC41LDEuNyAxLjYsMS43IDAuNywwIDEuMiwtMC4zIDEuNCwtMSBoIDEuMiBjIC0wLjMsMS4zIC0xLjQsMiAtMi42LDIgLTEuOCwwIC0yLjgsLTEuMyAtMi44LC0zLjEgMCwtMS43IDEuMSwtMy4xIDIuOCwtMy4xIDEuOCwwIDMsMS43IDIuNywzLjQgaCAtNC4zIHYgMC4xIHogbSAzLC0wLjggYyAwLC0wLjggLTAuNiwtMS41IC0xLjUsLTEuNSAtMC45LDAgLTEuNSwwLjcgLTEuNSwxLjUgaCAzIHogbSAyLjMsLTIuNCBoIDEuMiB2IDAuOSBsIDAsMCBjIDAuNCwtMC42IDEsLTEgMS44LC0xIDEuMywwIDIuMSwwLjcgMi4xLDIgdiA0IGggLTEuMyBWIDYuNiBjIDAsLTAuOSAtMC40LC0xLjMgLTEuMSwtMS4zIC0wLjksMCAtMS40LDAuNyAtMS40LDEuNSB2IDMuNCBoIC0xLjMgViA0LjQgeiBtIDUuOSwwIGggMSBWIDIuNyBoIDEuMyB2IDEuNyBoIDEuMiB2IDEgSCAxMjEgdiAzLjEgYyAwLDAuNSAwLDAuOCAwLjYsMC44IDAuMiwwIDAuNCwwIDAuNSwwIHYgMSBjIC0wLjMsMCAtMC42LDAuMSAtMC44LDAuMSAtMS4zLDAgLTEuNiwtMC41IC0xLjYsLTEuNSBWIDUuNCBoIC0xIHYgLTEgeiBNIDU4LjUsMTguOSBjIDAsLTEuOCAxLjEsLTMuMSAyLjksLTMuMSAxLjksMCAyLjksMS4zIDIuOSwzLjEgMCwxLjggLTEuMSwzLjEgLTIuOSwzLjEgLTEuOCwwIC0yLjksLTEuMyAtMi45LC0zLjEgeiBtIDQuNiwwIGMgMCwtMSAtMC41LC0yIC0xLjcsLTIgLTEuMSwwIC0xLjcsMSAtMS43LDIgMCwxIDAuNSwyLjEgMS43LDIuMSAxLjIsMCAxLjcsLTEuMSAxLjcsLTIuMSB6IE0gNjQuOSwxNiBoIDEgdiAtMC41IGMgMCwtMS41IDAuOCwtMS43IDEuNiwtMS43IDAuNCwwIDAuNywwIDAuOSwwLjEgdiAxIGMgLTAuMiwwIC0wLjMsLTAuMSAtMC42LC0wLjEgLTAuMywwIC0wLjYsMC4xIC0wLjYsMC42IFYgMTYgaCAxLjEgdiAxIGggLTEuMSB2IDQuOSBIIDY1LjkgViAxNyBoIC0xIHYgLTEgeiBtIDEyLjgsMC4zIGMgLTAuMiwtMC45IC0wLjgsLTEuNiAtMiwtMS42IC0xLjcsMCAtMi40LDEuNSAtMi40LDMuMSAwLDEuNSAwLjcsMy4xIDIuNCwzLjEgMS4yLDAgMS45LC0wLjkgMiwtMi4xIGggMS40IEMgNzksMjAuNyA3Ny43LDIyIDc1LjcsMjIgYyAtMi40LDAgLTMuOCwtMS45IC0zLjgsLTQuMiAwLC0yLjMgMS40LC00LjIgMy44LC00LjIgMS44LDAgMy4yLDEgMy40LDIuNyBoIC0xLjQgeiBtIDcuNCw0LjIgYyAwLDAuMyAwLjEsMC40IDAuMywwLjQgMC4xLDAgMC4yLDAgMC4zLDAgdiAwLjkgYyAtMC4yLDAuMSAtMC42LDAuMSAtMC44LDAuMSAtMC41LDAgLTAuOSwtMC4yIC0xLC0wLjcgLTAuNSwwLjUgLTEuMywwLjcgLTIsMC43IC0xLDAgLTIsLTAuNiAtMiwtMS43IDAsLTEuNSAxLjIsLTEuNyAyLjIsLTEuOCAwLjksLTAuMiAxLjcsLTAuMSAxLjcsLTAuOCAwLC0wLjcgLTAuNywtMC44IC0xLjIsLTAuOCAtMC43LDAgLTEuMiwwLjMgLTEuMywwLjkgSCA4MCBjIDAuMSwtMS41IDEuNCwtMS45IDIuNiwtMS45IDEuMSwwIDIuMywwLjUgMi4zLDEuNyB2IDMgaCAwLjIgeiBtIC0xLjIsLTEuNiBjIC0wLjQsMC4zIC0xLDAuMiAtMS42LDAuMyAtMC42LDAuMSAtMSwwLjMgLTEsMSAwLDAuNiAwLjcsMC43IDEuMiwwLjcgMC42LDAgMS40LC0wLjMgMS40LC0xLjEgViAxOC45IHogTSA4Ni41LDE2IGggMS4yIHYgMC45IGwgMCwwIGMgMC40LC0wLjYgMSwtMSAxLjgsLTEgMS4zLDAgMi4xLDAuNyAyLjEsMiB2IDQgaCAtMS4zIHYgLTMuNyBjIDAsLTAuOSAtMC40LC0xLjMgLTEuMSwtMS4zIC0wLjksMCAtMS40LDAuNyAtMS40LDEuNSB2IDMuNCBIIDg2LjUgViAxNiB6IG0gMTEuMiw0LjUgYyAwLDAuMyAwLjEsMC40IDAuMywwLjQgMC4xLDAgMC4yLDAgMC4zLDAgdiAwLjkgYyAtMC4yLDAuMSAtMC42LDAuMSAtMC44LDAuMSAtMC41LDAgLTAuOSwtMC4yIC0xLC0wLjcgLTAuNSwwLjUgLTEuMywwLjcgLTIsMC43IC0xLDAgLTIsLTAuNiAtMiwtMS43IDAsLTEuNSAxLjIsLTEuNyAyLjIsLTEuOCAwLjksLTAuMiAxLjcsLTAuMSAxLjcsLTAuOCAwLC0wLjcgLTAuNywtMC44IC0xLjIsLTAuOCAtMC43LDAgLTEuMiwwLjMgLTEuMywwLjkgaCAtMS4zIGMgMC4xLC0xLjUgMS40LC0xLjkgMi42LC0xLjkgMS4xLDAgMi4zLDAuNSAyLjMsMS43IHYgMyBoIDAuMiB6IG0gLTEuMywtMS42IGMgLTAuNCwwLjMgLTEsMC4yIC0xLjYsMC4zIC0wLjYsMC4xIC0xLDAuMyAtMSwxIDAsMC42IDAuNywwLjcgMS4yLDAuNyAwLjYsMCAxLjQsLTAuMyAxLjQsLTEuMSB2IC0wLjkgeiBtIDguMSwyLjkgaCAtMS4yIFYgMjEgbCAwLDAgYyAtMC4zLDAuNyAtMS4xLDAuOSAtMS44LDAuOSAtMS44LDAgLTIuNywtMS40IC0yLjcsLTMuMSAwLC0yLjEgMS4zLC0zIDIuNSwtMyAwLjcsMCAxLjUsMC4zIDEuOSwwLjkgbCAwLDAgdiAtMyBoIDEuMyB2IDguMSB6IE0gMTAxLjcsMjEgYyAxLjEsMCAxLjYsLTEgMS42LC0yLjEgMCwtMS4zIC0wLjYsLTIgLTEuNiwtMiAtMS4yLDAgLTEuNiwxLjEgLTEuNiwyLjEgMCwxIDAuNSwyIDEuNiwyIHogbSA5LjEsLTAuNSBjIDAsMC4zIDAuMSwwLjQgMC4zLDAuNCAwLjEsMCAwLjIsMCAwLjMsMCB2IDAuOSBjIC0wLjIsMC4xIC0wLjYsMC4xIC0wLjgsMC4xIC0wLjUsMCAtMC45LC0wLjIgLTEsLTAuNyAtMC41LDAuNSAtMS4zLDAuNyAtMiwwLjcgLTEsMCAtMiwtMC42IC0yLC0xLjcgMCwtMS41IDEuMiwtMS43IDIuMiwtMS44IDAuOSwtMC4yIDEuNywtMC4xIDEuNywtMC44IDAsLTAuNyAtMC43LC0wLjggLTEuMiwtMC44IC0wLjcsMCAtMS4yLDAuMyAtMS4zLDAuOSBoIC0xLjMgYyAwLjEsLTEuNSAxLjQsLTEuOSAyLjYsLTEuOSAxLjEsMCAyLjMsMC41IDIuMywxLjcgdiAzIGggMC4yIHogbSAtMS4zLC0xLjYgYyAtMC40LDAuMyAtMSwwLjIgLTEuNiwwLjMgLTAuNiwwLjEgLTEsMC4zIC0xLDEgMCwwLjYgMC43LDAuNyAxLjIsMC43IDAuNiwwIDEuNCwtMC4zIDEuNCwtMS4xIHYgLTAuOSB6IG0gMzcuNCwtOC43IEggMTQ2IGwgLTAuMiwtMC45IGMgLTAuOCwwLjkgLTEuNCwxLjEgLTIuNCwxLjEgLTIuNCwwIC0zLjgsLTEuOSAtMy44LC00LjIgMCwtMi4zIDEuNCwtNC4yIDMuOCwtNC4yIDEuOCwwIDMuMiwwLjkgMy40LDIuNyBoIC0xLjQgYyAtMC4xLC0xLjEgLTEuMSwtMS42IC0yLjEsLTEuNiAtMS43LDAgLTIuNCwxLjUgLTIuNCwzLjEgMCwxLjUgMC43LDMuMSAyLjQsMy4xIDEuNCwwIDIuMiwtMC44IDIuMywtMi4yIGggLTIuMSBWIDYgaCAzLjQgdiA0LjIgeiBtIDEuMiwtMi45IGMgMCwtMS44IDEuMSwtMy4xIDIuOSwtMy4xIDEuOCwwIDIuOSwxLjMgMi45LDMuMSAwLDEuOCAtMS4xLDMuMSAtMi45LDMuMSAtMS44LDAgLTIuOSwtMS4zIC0yLjksLTMuMSB6IG0gNC41LDAgYyAwLC0xIC0wLjUsLTIgLTEuNywtMiAtMS4xLDAgLTEuNywxIC0xLjcsMiAwLDEgMC41LDIuMSAxLjcsMi4xIDEuMiwwIDEuNywtMS4xIDEuNywtMi4xIHogbSA3LjUsMi45IGggLTEuMyBWIDkuNCBsIDAsMCBjIC0wLjMsMC42IC0xLDEgLTEuNywxIC0xLjUsMCAtMi4yLC0wLjggLTIuMiwtMi4zIFYgNC40IGggMS4zIFYgOCBjIDAsMSAwLjQsMS40IDEuMSwxLjQgMS4xLDAgMS40LC0wLjcgMS40LC0xLjYgViA0LjQgaCAxLjMgbCAwLjEsNS44IDAsMCB6IG0gMC44LC01LjggaCAxLjQgbCAxLjUsNC41IDAsMCAxLjQsLTQuNSBoIDEuMyBsIC0yLjEsNS44IEggMTYzIGwgLTIuMSwtNS44IHogbSA3LjIsMy4yIGMgMCwwLjkgMC41LDEuNyAxLjYsMS43IDAuNywwIDEuMiwtMC4zIDEuNCwtMSBoIDEuMiBjIC0wLjMsMS4zIC0xLjQsMiAtMi42LDIgLTEuOCwwIC0yLjgsLTEuMyAtMi44LC0zLjEgMCwtMS43IDEuMSwtMy4xIDIuOCwtMy4xIDEuOCwwIDMsMS43IDIuNywzLjQgaCAtNC4zIHYgMC4xIHogbSAzLC0wLjggYyAwLC0wLjggLTAuNiwtMS41IC0xLjUsLTEuNSAtMC45LDAgLTEuNSwwLjcgLTEuNSwxLjUgaCAzIHogbSAyLjMsLTIuNCBoIDEuMiB2IDEuMSBsIDAsMCBjIDAuMSwtMC42IDAuOSwtMS4zIDEuNywtMS4zIDAuMywwIDAuNCwwIDAuNSwwIHYgMS4yIGMgLTAuMiwwIC0wLjQsLTAuMSAtMC42LC0wLjEgLTAuOSwwIC0xLjYsMC43IC0xLjYsMiB2IDIuOCBoIC0xLjMgbCAwLjEsLTUuNyAwLDAgeiBtIDQsMCBoIDEuMiB2IDAuOSBsIDAsMCBjIDAuNCwtMC42IDEsLTEgMS44LC0xIDEuMywwIDIuMSwwLjcgMi4xLDIgdiA0IGggLTEuMyBWIDYuNiBjIDAsLTAuOSAtMC40LC0xLjMgLTEuMSwtMS4zIC0wLjksMCAtMS40LDAuNyAtMS40LDEuNSB2IDMuNCBoIC0xLjMgViA0LjQgeiBtIDcuNSwzLjIgYyAwLDAuOSAwLjUsMS43IDEuNiwxLjcgMC43LDAgMS4yLC0wLjMgMS40LC0xIGggMS4yIGMgLTAuMywxLjMgLTEuNCwyIC0yLjYsMiAtMS44LDAgLTIuOCwtMS4zIC0yLjgsLTMuMSAwLC0xLjcgMS4xLC0zLjEgMi44LC0zLjEgMS44LDAgMywxLjcgMi43LDMuNCBoIC00LjMgdiAwLjEgeiBtIDMsLTAuOCBjIDAsLTAuOCAtMC42LC0xLjUgLTEuNSwtMS41IC0wLjksMCAtMS41LDAuNyAtMS41LDEuNSBoIDMgeiBtIDIuMiwtMi40IGggMS4yIHYgMC44IGwgMCwwIGMgMC40LC0wLjYgMC45LC0xIDEuOCwtMSAwLjcsMCAxLjQsMC4zIDEuNiwxIDAuNCwtMC42IDEsLTEgMS44LC0xIDEuMiwwIDEuOSwwLjUgMS45LDIgdiA0IGggLTEuMyBWIDYuOCBjIDAsLTAuOSAtMC4xLC0xLjYgLTEuMSwtMS42IC0wLjksMCAtMS4yLDAuNiAtMS4yLDEuNiB2IDMuNCBoIC0xLjMgViA2LjUgYyAwLC0wLjggLTAuMiwtMS4yIC0xLC0xLjIgLTAuNywwIC0xLjMsMC41IC0xLjMsMS41IHYgMy41IGggLTEuMyBWIDQuNCBoIDAuMiB6IG0gMTAuOCwzLjIgYyAwLDAuOSAwLjUsMS43IDEuNiwxLjcgMC43LDAgMS4yLC0wLjMgMS40LC0xIGggMS4yIGMgLTAuMywxLjMgLTEuNCwyIC0yLjYsMiAtMS44LDAgLTIuOCwtMS4zIC0yLjgsLTMuMSAwLC0xLjcgMS4xLC0zLjEgMi44LC0zLjEgMS44LDAgMywxLjcgMi43LDMuNCBoIC00LjMgdiAwLjEgeiBtIDMsLTAuOCBjIDAsLTAuOCAtMC42LC0xLjUgLTEuNSwtMS41IC0wLjksMCAtMS41LDAuNyAtMS41LDEuNSBoIDMgeiBtIDIuMywtMi40IGggMS4yIHYgMC45IGwgMCwwIGMgMC40LC0wLjYgMSwtMSAxLjgsLTEgMS4zLDAgMi4xLDAuNyAyLjEsMiB2IDQgSCAyMTAgViA2LjYgYyAwLC0wLjkgLTAuNCwtMS4zIC0xLjEsLTEuMyAtMC45LDAgLTEuNCwwLjcgLTEuNCwxLjUgdiAzLjQgaCAtMS4zIFYgNC40IHogbSA1LjgsMCBoIDEgViAyLjcgaCAxLjMgdiAxLjcgaCAxLjIgdiAxIGggLTEuMiB2IDMuMSBjIDAsMC41IDAsMC44IDAuNiwwLjggMC4yLDAgMC40LDAgMC41LDAgdiAxIGMgLTAuMywwIC0wLjYsMC4xIC0wLjgsMC4xIC0xLjMsMCAtMS42LC0wLjUgLTEuNiwtMS41IFYgNS40IGggLTEgdiAtMSB6IE0gMTQ1LjIsMjEuOCBIIDE0NCBWIDIxIGwgMCwwIGMgLTAuMywwLjcgLTEuMSwwLjkgLTEuOCwwLjkgLTEuOCwwIC0yLjcsLTEuNCAtMi43LC0zLjEgMCwtMi4xIDEuMiwtMyAyLjUsLTMgMC43LDAgMS41LDAuMyAxLjksMC45IGwgMCwwIHYgLTMgaCAxLjMgdiA4LjEgeiBNIDE0Mi4zLDIxIGMgMS4xLDAgMS42LC0xIDEuNiwtMi4xIDAsLTEuMyAtMC42LC0yIC0xLjYsLTIgLTEuMiwwIC0xLjYsMS4xIC0xLjYsMi4xIDAsMSAwLjUsMiAxLjYsMiB6IG0gOS40LDAuOCBoIC0xLjMgViAyMSBsIDAsMCBjIC0wLjMsMC42IC0xLDEgLTEuNywxIC0xLjUsMCAtMi4yLC0wLjggLTIuMiwtMi4zIFYgMTYgaCAxLjMgdiAzLjYgYyAwLDEgMC40LDEuNCAxLjEsMS40IDEuMSwwIDEuNCwtMC43IDEuNCwtMS42IFYgMTYgaCAxLjMgdiA1LjggaCAwLjEgeiBtIDEwLjEsLTUuNSBjIC0wLjIsLTAuOSAtMC44LC0xLjYgLTIsLTEuNiAtMS43LDAgLTIuNCwxLjUgLTIuNCwzLjEgMCwxLjUgMC43LDMuMSAyLjQsMy4xIDEuMywwIDEuOSwtMC45IDIsLTIuMSBoIDEuNCBjIC0wLjEsMS45IC0xLjUsMy4zIC0zLjQsMy4zIC0yLjQsMCAtMy44LC0xLjkgLTMuOCwtNC4yIDAsLTIuMyAxLjQsLTQuMiAzLjgsLTQuMiAxLjgsMCAzLjIsMSAzLjQsMi43IGggLTEuNCB2IC0wLjEgeiBtIDcuMyw0LjIgYyAwLDAuMyAwLjEsMC40IDAuMywwLjQgMC4xLDAgMC4yLDAgMC4zLDAgdiAwLjkgYyAtMC4yLDAuMSAtMC42LDAuMSAtMC44LDAuMSAtMC41LDAgLTAuOSwtMC4yIC0xLC0wLjcgLTAuNSwwLjUgLTEuMywwLjcgLTIsMC43IC0xLDAgLTIsLTAuNiAtMiwtMS43IDAsLTEuNSAxLjIsLTEuNyAyLjIsLTEuOCAwLjksLTAuMiAxLjcsLTAuMSAxLjcsLTAuOCAwLC0wLjcgLTAuNywtMC44IC0xLjIsLTAuOCAtMC43LDAgLTEuMiwwLjMgLTEuMywwLjkgSCAxNjQgYyAwLjEsLTEuNSAxLjQsLTEuOSAyLjYsLTEuOSAxLjEsMCAyLjMsMC41IDIuMywxLjcgdiAzIGggMC4yIHogbSAtMS4zLC0xLjYgYyAtMC40LDAuMyAtMSwwLjIgLTEuNiwwLjMgLTAuNiwwLjEgLTEsMC4zIC0xLDEgMCwwLjYgMC43LDAuNyAxLjIsMC43IDAuNiwwIDEuNCwtMC4zIDEuNCwtMS4xIHYgLTAuOSBsIDAsMCB6IG0gMi44LC0yLjkgaCAxLjIgdiAwLjkgbCAwLDAgYyAwLjQsLTAuNiAxLC0xIDEuOCwtMSAxLjMsMCAyLjEsMC43IDIuMSwyIHYgNCBoIC0xLjMgdiAtMy43IGMgMCwtMC45IC0wLjQsLTEuMyAtMS4xLC0xLjMgLTAuOSwwIC0xLjQsMC43IC0xLjQsMS41IHYgMy40IGggLTEuMyBWIDE2IHogbSAxMS4xLDQuNSBjIDAsMC4zIDAuMSwwLjQgMC4zLDAuNCAwLjEsMCAwLjIsMCAwLjMsMCB2IDAuOSBjIC0wLjIsMC4xIC0wLjYsMC4xIC0wLjgsMC4xIC0wLjUsMCAtMC45LC0wLjIgLTEsLTAuNyAtMC41LDAuNSAtMS4zLDAuNyAtMiwwLjcgLTEsMCAtMiwtMC42IC0yLC0xLjcgMCwtMS41IDEuMiwtMS43IDIuMiwtMS44IDAuOSwtMC4yIDEuNywtMC4xIDEuNywtMC44IDAsLTAuNyAtMC43LC0wLjggLTEuMiwtMC44IC0wLjcsMCAtMS4yLDAuMyAtMS4zLDAuOSBoIC0xLjMgYyAwLjEsLTEuNSAxLjQsLTEuOSAyLjYsLTEuOSAxLjEsMCAyLjMsMC41IDIuMywxLjcgdiAzIGggMC4yIHogbSAtMS4zLC0xLjYgYyAtMC40LDAuMyAtMSwwLjIgLTEuNiwwLjMgLTAuNiwwLjEgLTEsMC4zIC0xLDEgMCwwLjYgMC43LDAuNyAxLjIsMC43IDAuNiwwIDEuNCwtMC4zIDEuNCwtMS4xIHYgLTAuOSBsIDAsMCB6IG0gOC4yLDIuOSBoIC0xLjIgViAyMSBsIDAsMCBjIC0wLjMsMC43IC0xLjEsMC45IC0xLjgsMC45IC0xLjgsMCAtMi43LC0xLjQgLTIuNywtMy4xIDAsLTIuMSAxLjMsLTMgMi41LC0zIDAuNywwIDEuNSwwLjMgMS45LDAuOSBsIDAsMCB2IC0zIGggMS4zIHYgOC4xIHogTSAxODUuNywyMSBjIDEuMSwwIDEuNiwtMSAxLjYsLTIuMSAwLC0xLjMgLTAuNiwtMiAtMS42LC0yIC0xLjIsMCAtMS42LDEuMSAtMS42LDIuMSAwLDEgMC41LDIgMS42LDIgeiBtIDkuMSwtMC41IGMgMCwwLjMgMC4xLDAuNCAwLjMsMC40IDAuMSwwIDAuMiwwIDAuMywwIHYgMC45IGMgLTAuMiwwLjEgLTAuNiwwLjEgLTAuOCwwLjEgLTAuNSwwIC0wLjksLTAuMiAtMSwtMC43IC0wLjUsMC41IC0xLjMsMC43IC0yLDAuNyAtMSwwIC0yLC0wLjYgLTIsLTEuNyAwLC0xLjUgMS4yLC0xLjcgMi4yLC0xLjggMC45LC0wLjIgMS43LC0wLjEgMS43LC0wLjggMCwtMC43IC0wLjcsLTAuOCAtMS4yLC0wLjggLTAuNywwIC0xLjIsMC4zIC0xLjMsMC45IGggLTEuMyBjIDAuMSwtMS41IDEuNCwtMS45IDIuNiwtMS45IDEuMSwwIDIuMywwLjUgMi4zLDEuNyB2IDMgaCAwLjIgeiBtIC0xLjMsLTEuNiBjIC0wLjQsMC4zIC0xLDAuMiAtMS42LDAuMyAtMC42LDAuMSAtMSwwLjMgLTEsMSAwLDAuNiAwLjcsMC43IDEuMiwwLjcgMC42LDAgMS40LC0wLjMgMS40LC0xLjEgdiAtMC45IGwgMCwwIHoiLz4NCgk8L2c+DQo8L3N2Zz4NCg==" style="float:left;width:220px;padding:5px" alt="GoC Header"></div></div></div><div id="activityInformationContainer" class="containerSegment container gridContainerElement gridContainer visible nohighlight" value="undefined"><div id="activityInformationHeadingcontainer" class="container gridHeading headingElement subsectionHeading visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Activity Information" fr="Données d'activité">Activity Information</h2></div><div id="activityInformationTCIMSContainer" class="containerSegment container gridContainerElement gridContainer formContainerDouble visible nohighlight" value="undefined"><div id="activityNumbercontainer" class="textElement container gridElement visible nohighlight"><label en="TCIMS Activity Number" fr="Numéro de l'activité SGILT" class="translation" for="activityNumber">TCIMS Activity Number</label><input type="text" class="textSegment input" id="activityNumber" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="inspectionDatecontainer" class="textElement container gridElement visible nohighlight"><label en="Inspection Date (YYYY-MM-DD)" fr="Date de l'inspection (AAAA-MM-JJ)" class="translation" for="inspectionDate">Inspection Date (YYYY-MM-DD)</label><input type="text" class="textSegment input" id="inspectionDate" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="inspectorcontainer" class="textElement container gridElement visible nohighlight"><label en="Name of Inspector" fr="Nom de l'inspecteur" class="translation" for="inspector">Name of Inspector</label><input type="text" class="textSegment input" id="inspector" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="inspectionLocationcontainer" class="optionElement container gridElement visible nohighlight"><label en="Inspection Conducted" fr="Inspection réalisée" class="translation" for="inspectionLocation">Inspection Conducted</label><select class="optionSegment input" id="inspectionLocation" onchange="FORMAPP.update(this);" value="inOffice" disabled="true"><option en="At designated workplace" fr="Sur le lieu de travail désigné" class="translation" value="inOffice" selected="selected">At designated workplace</option><option en="At home or elsewhere" fr="A la maison ou ailleurs" class="translation" value="elsewhere">At home or elsewhere</option></select></div><div id="streamcontainer" class="optionElement container gridElement visible nohighlight"><label en="Stream" fr="Stream" class="translation" for="stream">Stream</label><select class="optionSegment input" id="stream" onchange="FORMAPP.update(this);" value="" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="A - Top Retailers" fr="A - Principaux détaillants" class="translation" value="A">A - Top Retailers</option><option en="B1 - Small/Medium Retailers" fr="B1 - Petits et moyens détaillants" class="translation" value="B1">B1 - Small/Medium Retailers</option><option en="B2 - Small/Medium Retailers" fr="B2 - Petits et moyens détaillants" class="translation" value="B2">B2 - Small/Medium Retailers</option><option en="C - Vaping - SM" fr="C- Vapotage - SM" class="translation" value="C">C - Vaping - SM</option><option en="D - Unknown Vaping" fr="D - Vapotage inconnu" class="translation" value="D">D - Unknown Vaping</option><option en="H - Tobacco" fr="H - Tabac" class="translation" value="H">H - Tobacco</option></select></div><div id="stagecontainer" class="optionElement container gridElement visible nohighlight"><label en="Type of Inspection" fr="Type d'inspection" class="translation" for="stage">Type of Inspection</label><select class="optionSegment input" id="stage" onchange="FORMAPP.update(this);" value="initialInspection" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="Initial" fr="Inspection initiale" class="translation" value="initialInspection" selected="selected">Initial</option><option en="Continued Non Compliance Inspection" fr="Inspection de non-conformité continue" class="translation" value="continuedNonComplianceInspection">Continued Non Compliance Inspection</option></select></div><div id="reasoncontainer" class="optionElement container gridElement visible nohighlight"><label en="Reason" fr="Raison" class="translation" for="reason">Reason</label><select class="optionSegment input" id="reason" onchange="FORMAPP.update(this);" value="planned" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="Planned" fr="Planifiée" class="translation" value="planned" selected="selected">Planned</option><option en="Complaint" fr="Inspection liée à une pliante" class="translation" value="complaint">Complaint</option></select></div></div></div><div id="verificationContainer" class="containerSegment container gridContainerElement gridContainer formContainerDouble hidden nohighlight" value="undefined"><div id="nameOfVerifiercontainer" class="textElement container gridElement visible nohighlight"><label en="Name of Verifier" fr="Nom du vérificateur" class="translation" for="nameOfVerifier">Name of Verifier</label><input type="text" class="textSegment input" id="nameOfVerifier" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="dateVerifiedcontainer" class="textElement container gridElement visible nohighlight"><label en="Date Verified (YYYY-MM-DD)" fr="Date de vérification (AAAA-MM-JJ)" class="translation" for="dateVerified">Date Verified (YYYY-MM-DD)</label><input type="text" class="textSegment input" id="dateVerified" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div></div><div id="environmentalScanContainer" class="containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight" value="undefined"><div id="environmentalScanHeadercontainer" class="container gridHeading headingElement visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Commercial Website Information" fr="Renseignements sur le site internet commercial">Commercial Website Information</h2></div><div id="establishmentInformationURLContainer" class="containerSegment container gridContainerElement gridContainer formContainerDouble visible nohighlight" value="undefined"><div id="nameOfEstablishmentcontainer" class="textElement container gridElement visible nohighlight"><label en="Regulated Party" fr="Partie réglementée" class="translation" for="nameOfEstablishment">Regulated Party</label><input type="text" class="textSegment input" id="nameOfEstablishment" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="urlcontainer" class="textElement container gridElement visible nohighlight"><label en="URL Entity" fr="URL de l'entité" class="translation" for="url">URL Entity</label><input type="text" class="textSegment input" id="url" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div></div><div id="establishmentInformationOtherContainer" class="containerSegment container gridContainerElement gridContainer formContainerDouble visible nohighlight" value="undefined"><div id="ownerNamecontainer" class="textElement container gridElement visible nohighlight"><label en="Owner Name" fr="Nom du propriétaire" class="translation" for="ownerName">Owner Name</label><input type="text" class="textSegment input" id="ownerName" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="emailAddresscontainer" class="textElement container gridElement visible nohighlight"><label en="Email Address" fr="Adresse courriel" class="translation" for="emailAddress">Email Address</label><input type="text" class="textSegment input" id="emailAddress" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="platformcontainer" class="optionElement container gridElement visible nohighlight"><label en="Online Platform" fr="Plateforme en ligne" class="translation" for="platform">Online Platform</label><select class="optionSegment input" id="platform" onchange="FORMAPP.update(this);" value="website" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="Website" fr="Site web" class="translation" value="website" selected="selected">Website</option><option en="Facebook" fr="Facebook" class="translation" value="facebook">Facebook</option><option en="Instagram" fr="Instagram" class="translation" value="instagram">Instagram</option><option en="YouTube" fr="YouTube" class="translation" value="youtube">YouTube</option><option en="X" fr="X" class="translation" value="twitter">X</option><option en="Snapchat" fr="Snapchat" class="translation" value="snapchat">Snapchat</option><option en="Other" fr="Autre" class="translation" value="other">Other</option></select></div><div id="onlineOnlycontainer" class="optionElement container gridElement visible nohighlight"><label en="Online Presence Only" fr="Présence en ligne uniquement" class="translation" for="onlineOnly">Online Presence Only</label><select class="optionSegment input" id="onlineOnly" onchange="FORMAPP.update(this);" value="" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="Yes" fr="Oui" class="translation" value="yes">Yes</option><option en="No" fr="Non" class="translation" value="no">No</option></select></div><div id="agmTypecontainer" class="optionElement container gridElement visible nohighlight"><label en="AGM Type" fr="Type de MVA" class="translation" for="agmType">AGM Type</label><select class="optionSegment input" id="agmType" onchange="FORMAPP.update(this);" value="" disabled="true"><option en="Select" fr="Choisir" class="translation" value="">Select</option><option en="No AGM" fr="Aucune MVA" class="translation" value="noAGM">No AGM</option><option en="Warning displayed" fr="Avertissement affiché" class="translation" value="warningAGM">Warning displayed</option><option en="Visitor Verified Age" fr="Âge vérifié par le visiteur" class="translation" value="vvaAGM">Visitor Verified Age</option><option en="Electronic Age Verification Solution" fr="Solution de vérification électronique do l'âge" class="translation" value="eavsAGM">Electronic Age Verification Solution</option></select></div><div id="shippingCompanycontainer" class="textElement container gridElement visible nohighlight"><label en="Name of Shipping Company" fr="Nom de la compagnie de livraison" class="translation" for="shippingCompany">Name of Shipping Company</label><input type="text" class="textSegment input" id="shippingCompany" onchange="FORMAPP.update(this);" value="" disabled="true"></div></div><div id="establishmentInformationAddressContainer" class="containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight" value="undefined"><div id="addressOfEstablishmentcontainer" class="textElement container gridElement visible nohighlight"><label en="Address of Establishment" fr="Adresse de l'établissement" class="translation" for="addressOfEstablishment">Address of Establishment</label><input type="text" class="textSegment input" id="addressOfEstablishment" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div></div><div id="whoisContainer" class="containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight" value="undefined"><div id="screenshotNamesOfWhoisInfocontainer" class="infoElement container gridElement service-item visible nohighlight"><div class="infoSegment translation" id="screenshotNamesOfWhoisInfo" en="Name of registry information screenshot(s)" fr="Capture(s) d’écran des renseignements du registre" value="undefined"><div>Name of registry information screenshot(s)</div></div></div><div id="screenshotNamesOfWhoisContainer" class="containerSegment container gridContainerElement gridContainer visible nohighlight" value="undefined"><div id="screenshotNamesOfWhoiscontainer" class="textElement container gridElement screenshotName visible nohighlight"><label en="" fr="" class="translation" for="screenshotNamesOfWhois"></label><input type="text" class="textSegment input" id="screenshotNamesOfWhois" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div></div></div><button en="Add Registry Information Screenshot" fr="Ajouter une capture d'écran des informations du registre" class="translation buttonElement screenshotButton visible nohighlight" id="addWhoisScreenshot" onclick="FORMAPP.passDataToCallback(&quot;injectScreenshot&quot;, &quot;screenshotNamesOfWhois,screenshotNamesOfWhoisContainer,whois&quot;)" value="undefined" disabled="true">Add Registry Information Screenshot</button></div><div id="attestationContainer" class="containerSegment container gridContainerElement gridContainer single visible nohighlight" value="undefined"><div id="attestationHeadercontainer" class="container gridHeading headingElement visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Part IV Attestation" fr=" Attestation pour la partie IV">Part IV Attestation</h2></div><div id="attestationDescriptioncontainer" class="infoElement container gridElement visible nohighlight"><div class="infoSegment translation" id="attestationDescription" en="&lt;b&gt;Definition of promotion&lt;/b&gt;&lt;br&gt;&lt;b&gt;18 (1)&lt;/b&gt; In this Part, promotion means a representation about a product or service by any means, whether directly or indirectly, including any communication of information about a product or service and its price and distribution, that is likely to influence and shape attitudes, beliefs and behaviours about the product or service.&lt;br&gt;&lt;hr&gt;" fr=" &lt;b&gt;Définition de promotion&lt;/b&gt;&lt;br&gt;&lt;b&gt;18 (1)&lt;/b&gt; Dans la présente partie, promotion s’entend de la présentation, par tout moyen, d’un produit ou d’un service — y compris la communication de renseignements sur son prix ou sa distribution —, directement ou indirectement, susceptible d’influencer et de créer des attitudes, croyances ou comportements au sujet de ce produit ou service." value="undefined"><div><b>Definition of promotion</b><br><b>18 (1)</b> In this Part, promotion means a representation about a product or service by any means, whether directly or indirectly, including any communication of information about a product or service and its price and distribution, that is likely to influence and shape attitudes, beliefs and behaviours about the product or service.<br><hr></div></div></div><div id="attestationCheckboxcontainer" class="checkboxElement container gridElement visible nohighlight"><div></div><label en="I attest all Part IV violations below meet the definition of promotion in TVPA S. 18." fr="J’atteste que toutes les infractions à la partie IV énoncées ci dessous répondent à la définition de  promotion prévue à l’article 18 de la LTPV." class="translation" for="attestationCheckbox">I attest all Part IV violations below meet the definition of promotion in TVPA S. 18.</label><div class="checkNode"><input type="checkbox" class="checkboxSegment input" id="attestationCheckbox" onchange="FORMAPP.update(this);" value="false" disabled="true"></div></div></div><div id="assessments" class="containerSegment container gridContainerElement gridContainer hidden nohighlight" value="undefined"><div id="assessmentsHeadingcontainer" class="container gridHeading headingElement visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Screenshot Assessments" fr="Évaluation de capture d'écran">Screenshot Assessments</h2></div><button en="Add Screenshot" fr="Ajouter une capture d'écran" class="translation buttonElement bigBoldButtonText visible nohighlight" id="addAssessment" onclick="FORMAPP.inject(&quot;assessment&quot;, &quot;assessments&quot;, &quot;undefined&quot;, &quot;undefined&quot;, &quot;&quot;, &quot;checkCompletion&quot;)" value="undefined" disabled="true">Add Screenshot</button></div><div id="comments" class="containerSegment container gridContainerElement gridContainer dontBreak newPage visible nohighlight" value="undefined"><div id="commentboxHeadingcontainer" class="container gridHeading headingElement visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Comments" fr="Commentaires">Comments</h2></div><div id="commentboxcontainer" class="commentsElement container gridElement visible nohighlight" rows="6"><textarea class="commentsSegment input" id="commentbox" onchange="FORMAPP.update(this);" style="height: 132px;" disabled="true"></textarea></div></div><div id="followUpContainer" class="containerSegment container gridContainerElement gridContainer formContainerDouble hidden nohighlight" value="undefined"><div id="followUpHeadercontainer" class="container gridHeading headingElement visible nohighlight"><div></div><h2 class="headingElement container gridHeading translation" en="Follow Up" fr="Suivi">Follow Up</h2></div><div id="callDatecontainer" class="textElement container gridElement visible nohighlight"><label en="Call Date (YYYY-MM-DD)" fr="Date de téléphone (AAAA-MM-JJ)" class="translation" for="callDate">Call Date (YYYY-MM-DD)</label><input type="text" class="textSegment input" id="callDate" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div><div id="wlSentDatecontainer" class="textElement container gridElement visible nohighlight"><label en="WL Sent Date (YYYY-MM-DD)" fr="Date d'envoi de la lettre d'avertissement (AAAA-MM-JJ)" class="translation" for="wlSentDate">WL Sent Date (YYYY-MM-DD)</label><input type="text" class="textSegment input" id="wlSentDate" onchange="FORMAPP.update(this);" value="" disabled="true"><div></div></div></div><div class="footer"><hr><p>Online TVPA Inspection / Inspection sur ligne de LTPV<br> © Health Canada 2025 / © Santé Canada 2025</p><a href="https://laws-lois.justice.gc.ca/eng/acts/t-11.5/FullText.html"><i>Tobacco and Vaping Products Act</i></a><div><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4NCjxzdmcgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHZpZXdCb3g9IjAgMCAxNDMgMzQiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaW5ZTWluIG1lZXQiPg0KPCEtLSBXZWIgRXhwZXJpZW5jZSBUb29sa2l0IChXRVQpIC8gQm/DrnRlIMOgIG91dGlscyBkZSBsJ2V4cMOpcmllbmNlIFdlYiAoQk9FVykNCnd3dy50YnMuZ2MuY2Evd3Mtbncvd2V0LWJvZXcvdGVybXMgLyB3d3cuc2N0LmdjLmNhL3dzLW53L3dldC1ib2V3L2NvbmRpdGlvbnMgLS0+DQoJPGRlZnM+DQoJCTxzdHlsZSB0eXBlPSJ0ZXh0L2NzcyI+DQoJCQkuZmlwX3RleHQge2ZpbGw6IzAwMDt9LmZpcF9mbGFnIHtmaWxsOiNGMDA7fQ0KCQk8L3N0eWxlPg0KCTwvZGVmcz4NCgk8ZyBpZD0id21tcyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTEsIC0xKSI+DQoJCTxwYXRoIGNsYXNzPSJmaXBfZmxhZyIgZD0iTTEzNy45LDEuMmg1LjJ2MTAuNGgtNS4yVjEuMnogTTEyOC45LDYuNGwtMC4zLDAuMWMwLDAsMS44LDEuNSwxLjgsMS42YzAuMSwwLjEsMC4yLDAuMSwwLjEsMC40IGMtMC4xLDAuMy0wLjIsMC42LTAuMiwwLjZzMS42LTAuMywxLjgtMC40YzAuMiwwLDAuMywwLDAuMywwLjJjMCwwLjItMC4xLDEuOS0wLjEsMS45aDAuNWMwLDAtMC4xLTEuOC0wLjEtMS45IGMwLTAuMiwwLjEtMC4yLDAuMy0wLjJjMC4yLDAsMS44LDAuNCwxLjgsMC40cy0wLjEtMC40LTAuMi0wLjZjLTAuMS0wLjMsMC0wLjMsMC4xLTAuNGMwLjEtMC4xLDEuOC0xLjYsMS44LTEuNmwtMC4zLTAuMSBjLTAuMi0wLjEtMC4xLTAuMi0wLjEtMC4zczAuMy0xLjEsMC4zLTEuMXMtMC44LDAuMi0wLjksMC4yYy0wLjEsMC0wLjIsMC0wLjItMC4xcy0wLjItMC41LTAuMi0wLjVzLTAuOSwxLTEsMS4xIGMtMC4yLDAuMi0wLjQsMC0wLjMtMC4yYzAtMC4yLDAuNS0yLjMsMC41LTIuM3MtMC41LDAuMy0wLjcsMC40cy0wLjMsMC4xLTAuMy0wLjFjLTAuMS0wLjItMC43LTEuMy0wLjctMS40YzAsMC0wLjYsMS4yLTAuNywxLjQgcy0wLjIsMC4yLTAuMywwLjFjLTAuMi0wLjEtMC43LTAuNC0wLjctMC40czAuNSwyLjEsMC41LDIuM3MtMC4xLDAuMy0wLjMsMC4ybC0xLTEuMWMwLDAtMC4xLDAuMy0wLjIsMC40YzAsMC4xLTAuMSwwLjItMC4yLDAuMSBjLTAuMiwwLTEtMC4yLTEtMC4yczAuMywxLDAuNCwxLjFDMTI5LjEsNi4xLDEyOS4xLDYuMywxMjguOSw2LjR6IE0xMjIuMiwxLjJoNS4ydjEwLjRoLTUuMlYxLjJ6Ii8+DQoJCTxwYXRoIGNsYXNzPSJmaXBfdGV4dCIgZD0iTTE0NC4yLDMyLjRjLTAuNCwwLjktMS4yLDEuMi0xLjcsMS4yYy0wLjYsMC0yLjQtMC4xLTIuNC00LjhjMCwwLDAtOS41LDAtMTAuMWMwLTMuMS0yLjQtNS42LTguNi01LjYgYy02LjcsMC02LjgsMy4zLTYuOCw0LjFjLTAuMSwwLjksMC40LDEuOSwyLjEsMS45YzEuNSwwLDEuOS0xLjcsMi4xLTIuM2MwLjItMC43LDAuMy0yLjcsMy0yLjdjMi4zLDAsMy43LDIsMy44LDQuOSBjMCwwLjUsMCwwLjgsMCwxLjFjMCwwLjIsMCwwLjMsMCwwLjVsMCwwbDAsMHYwLjFjLTAuMiwxLTAuNywxLjUtMS42LDEuOWMtMS4yLDAuNi00LjcsMS4xLTUuMSwxLjJjLTEuNCwwLjMtNS4zLDEuMy01LjIsNS40IGMwLjEsNCw0LjEsNS40LDYuOSw1LjNjMi43LTAuMSw0LjMtMS4yLDUtMS44YzAuNC0wLjMsMC40LTAuMywwLjcsMC4xYzAuNCwwLjQsMS43LDEuNyw0LjgsMS43YzMuMiwwLDMuNi0xLjUsMy44LTIgQzE0NS4xLDMyLjIsMTQ0LjQsMzEuOSwxNDQuMiwzMi40eiBNMTMxLjcsMzMuNWMtMi44LDAtMy41LTIuMy0zLjUtMy41YzAtMS4xLDAuNi0zLjQsMy40LTVjMCwwLDEuMy0wLjgsMy44LTEuOCBjMC4xLDAsMC4yLDAsMC4yLDBzMC4xLDAuMSwwLjEsMC4ybDAsMGwwLDB2MC4xbDAsMGwwLDB2MC4xbDAsMGwwLDBsMCwwdjQuMkMxMzUuNywzMS4xLDEzNC4xLDMzLjUsMTMxLjcsMzMuNXogTTEyMi41LDMzLjQgYy0wLjQtMC4xLTIuOSwwLjItMi45LTcuNHMwLTIzLjksMC0yMy45YzAtMC4zLDAtMS4xLTAuOS0xLjFjLTAuOSwwLTYuOSwwLjMtNy4zLDAuNGMtMC40LDAtMC43LDAuNSwwLDAuNSBjMC43LDAuMSwzLjksMC4zLDMuOSw1LjZjMCwyLjYsMCw1LjIsMCw3LjFjMCwwLjEsMCwwLjIsMCwwLjJjMCwwLjIsMCwwLjMtMC4xLDAuNGMwLDAsMCwwLDAsMC4xbDAsMGMtMC4xLDAuMS0wLjIsMC0wLjUtMC4yIGMtMC41LTAuNC0yLjgtMS44LTUuNy0xLjhjLTQuNywwLTEwLjUsMy40LTEwLjUsMTAuNGMwLDcuNSw1LjMsMTEuMSwxMC44LDExLjFjMi43LDAsNC42LTEuMiw1LjMtMS42YzAuOC0wLjUsMC43LTAuNCwwLjgsMC4zIGMwLjEsMC41LDAsMS41LDEuNCwxLjRjMS41LTAuMiw1LjEtMC42LDUuOC0wLjdDMTIzLjMsMzMuOSwxMjMuMSwzMy41LDEyMi41LDMzLjR6IE0xMTAuMSwzMy43Yy00LjQsMC02LjctNS4yLTYuNy0xMC4yIGMwLTUuNSwzLjEtOS4yLDYuNC05YzQuMywwLjMsNS40LDMuNyw1LjUsOS44YzAsMC40LDAsMC44LDAsMS4zQzExNS4yLDMxLjYsMTEyLjcsMzMuNywxMTAuMSwzMy43eiBNOTguNCwzMi40IGMtMC40LDAuOS0xLjIsMS4yLTEuNywxLjJjLTAuNiwwLTIuNC0wLjEtMi40LTQuOGMwLDAsMC05LjUsMC0xMC4xYzAtMy4xLTIuNC01LjYtOC42LTUuNmMtNi43LDAtNi44LDMuMy02LjgsNC4xIGMtMC4xLDAuOSwwLjQsMS45LDIuMSwxLjljMS41LDAsMS45LTEuNywyLjEtMi4zYzAuMi0wLjcsMC4zLTIuNywzLTIuN2MyLjMsMCwzLjgsMiwzLjgsNXYwLjFjMCwwLjEsMCwwLjIsMCwwLjJ2MC4zIGMwLDAuMSwwLDAuMywwLDAuNGMtMC4xLDEuNS0wLjUsMi0xLjcsMi42Yy0xLjIsMC42LTQuNywxLjEtNS4xLDEuMmMtMS40LDAuMy01LjMsMS4zLTUuMiw1LjRjMC4xLDQsNC4xLDUuNCw2LjksNS4zIGMyLjctMC4xLDQuMy0xLjIsNS0xLjhjMC40LTAuMywwLjQtMC4zLDAuNywwLjFjMC40LDAuNCwxLjcsMS43LDQuOCwxLjdjMy4yLDAsMy42LTEuNSwzLjgtMkM5OS4zLDMyLjIsOTguNywzMS45LDk4LjQsMzIuNHogIE04NiwzMy41Yy0yLjgsMC0zLjUtMi4zLTMuNS0zLjVjMC0xLjEsMC42LTMuNCwzLjQtNWMwLDAsMS4zLTAuOCwzLjgtMS44YzAuMSwwLDAuMiwwLDAuMiwwdjAuMWwwLDBsMCwwYzAsMC4xLDAsMC4yLDAsMC40di0wLjEgYzAsMCwwLDAsMCwwLjF2NC4yQzg5LjksMzEuMSw4OC4zLDMzLjUsODYsMzMuNXogTTc2LjQsMzMuNGMtMC44LTAuMi0yLjItMS4xLTIuMi01LjV2LThjMC0xLjksMC4yLTYuOC03LjMtNi44IGMtMy45LDAtNi4xLDItNi4zLDIuMWMtMC4zLDAuMy0wLjUsMC40LTAuNi0wLjFjLTAuMS0wLjQtMC4zLTEtMC40LTEuNGMtMC4xLTAuMy0wLjMtMC42LTEtMC41Yy0wLjcsMC4xLTUuMSwwLjgtNS45LDEgYy0wLjcsMC4yLTAuNSwwLjUsMCwwLjZjMC41LDAuMSwyLjksMC4zLDIuOSw0LjRzMCw4LjYsMCw4LjZjMCw1LTEsNS40LTEuOSw1LjdjLTEuMiwwLjMtMC42LDAuNy0wLjEsMC43YzAsMCw4LjksMCw5LjEsMCBjMC42LDAsMC45LTAuNi0wLjMtMC44Yy0xLjItMC4yLTIuMy0wLjktMi4zLTQuOGMwLTAuNCwwLTQuNywwLTUuNWMwLTIuMS0wLjUtOC41LDUuMy04LjZjNC4xLTAuMSw0LjUsMy4zLDQuNSw1LjV2OC41IGMwLDMuNS0xLDQuNi0yLjIsNC44Yy0xLjEsMC4yLTAuOSwwLjctMC4zLDAuN2MwLjIsMCw5LjMsMCw5LjMsMEM3Ny4yLDM0LjIsNzcuNywzMy43LDc2LjQsMzMuNHogTTUyLjEsMzIuNCBjLTAuNCwwLjktMS4yLDEuMi0xLjcsMS4yYy0wLjYsMC0yLjQtMC4xLTIuNC00LjhjMCwwLDAtOS41LDAtMTAuMWMwLTMuMS0yLjQtNS42LTguNi01LjZjLTYuNywwLTYuOCwzLjMtNi44LDQuMSBjLTAuMSwwLjksMC40LDEuOSwyLjEsMS45YzEuNSwwLDEuOS0xLjcsMi4xLTIuM2MwLjItMC43LDAuMy0yLjcsMy0yLjdjMi4zLDAsMy43LDIsMy44LDQuOWMwLDAuNSwwLDAuOCwwLDEuMSBjMCwwLjIsMCwwLjQtMC4xLDAuNXYwLjFsMCwwYy0wLjIsMS0wLjcsMS41LTEuNiwxLjljLTEuMiwwLjYtNC43LDEuMS01LjEsMS4yYy0xLjQsMC4zLTUuMywxLjMtNS4yLDUuNGMwLjEsNCw0LjEsNS40LDYuOSw1LjMgYzIuNy0wLjEsNC4zLTEuMiw1LTEuOGMwLjQtMC4zLDAuNC0wLjMsMC43LDAuMWMwLjQsMC40LDEuNywxLjcsNC44LDEuN2MzLjIsMCwzLjYtMS41LDMuOC0yQzUzLDMyLjIsNTIuMywzMS45LDUyLjEsMzIuNHogIE0zOS42LDMzLjVjLTIuOCwwLTMuNS0yLjMtMy41LTMuNXMwLjYtMy40LDMuNC01YzAsMCwxLjMtMC44LDMuOC0xLjhjMC4xLDAsMC4yLDAsMC4yLDBzMC4xLDAuMSwwLjEsMC4ybDAsMGwwLDBsMCwwIGMwLDAsMCwwLjEsMCwwLjJsMCwwbDAsMHYwLjFsMCwwbDAsMGwwLDB2NC4yQzQzLjYsMzEuMSw0MiwzMy41LDM5LjYsMzMuNXogTTMwLDI0LjhjLTEsMy4yLTIuOSw4LjQtOS44LDguNiBDMTMsMzMuNSw4LjcsMjguNiw4LjUsMTkuNUM4LjIsOS44LDEyLjQsMi40LDE4LjksMi4yYzcuMy0wLjEsOS45LDguNiwxMCw5LjljMC4xLDEsMS40LDAuOSwxLjQtMC4xYzAtMC41LTAuNi05LjEtMC44LTEwLjEgYy0wLjItMS0xLTAuNi0xLjItMC4yQzI4LjIsMiwyOC40LDEuNCwyOCwyLjNjLTAuNCwwLjktMS41LDAuNC0xLjksMC4zYy0xLjItMC41LTMuNS0xLjctNy4yLTEuNmMtOC41LDAuMi0xNy4yLDYuNS0xNywxNy41IGMwLjIsMTAuNyw4LjgsMTYuNywxNi44LDE2LjZjNy4zLTAuMSwxMS40LTQuNywxMi42LTEwQzMxLjcsMjMuOCwzMC40LDIzLjUsMzAsMjQuOHoiLz4NCgk8L2c+DQo8L3N2Zz4NCg==" style="float:right;width:80px;padding:5px;"></div></div></div>
+
+<div id="saveData" style="display:none;" version="v1.8.8.15 2026-06-23" formname="ONLINE_2026">{
+  "abridged": {
+    "type": "data",
+    "value": false,
+    "default": false,
+    "name": "abridged"
+  },
+  "threeFlavours": {
+    "type": "data",
+    "value": true,
+    "default": true,
+    "name": "threeFlavours"
+  },
+  "extended": {
+    "type": "data",
+    "value": false,
+    "default": false,
+    "name": "extended"
+  },
+  "extendedOptions": {
+    "type": "container",
+    "template": true,
+    "style": "formContainerDouble",
+    "elements": [
+      "referalOption",
+      "verificationOption"
+    ],
+    "requires": [
+      "_extended"
+    ],
+    "name": "extendedOptions",
+    "hidden": true
+  },
+  "referalOption": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "value": false,
+    "default": false,
+    "name": "referalOption",
+    "revisions": []
+  },
+  "verificationOption": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "value": false,
+    "default": false,
+    "name": "verificationOption",
+    "revisions": []
+  },
+  "wlSendDate": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "wlSendDate",
+    "revisions": []
+  },
+  "callDate": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "callDate",
+    "revisions": []
+  },
+  "nameOfVerifier": {
+    "type": "text",
+    "autocomplete": [
+      "inspectors"
+    ],
+    "value": "",
+    "default": "",
+    "name": "nameOfVerifier",
+    "revisions": []
+  },
+  "dateVerified": {
+    "type": "text",
+    "template": true,
+    "reset": true,
+    "value": "",
+    "default": "",
+    "name": "dateVerified",
+    "revisions": []
+  },
+  "verificationContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "nameOfVerifier",
+      "dateVerified"
+    ],
+    "type": "container",
+    "requires": [
+      "extended"
+    ],
+    "name": "verificationContainer",
+    "hidden": true
+  },
+  "verifiedWhere": {
+    "type": "info",
+    "template": true,
+    "requires": [
+      "verificationOption",
+      "_extended"
+    ],
+    "name": "verifiedWhere",
+    "hidden": true
+  },
+  "verifiedHeader": {
+    "type": "heading",
+    "template": true,
+    "requires": [
+      "verificationOption",
+      "_extended"
+    ],
+    "name": "verifiedHeader",
+    "hidden": true
+  },
+  "verifiedWhereLabel": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "value": false,
+    "default": false,
+    "name": "verifiedWhereLabel",
+    "revisions": []
+  },
+  "verifiedWhereImage": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "value": false,
+    "default": false,
+    "name": "verifiedWhereImage",
+    "revisions": []
+  },
+  "verifiedWhereDescription": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "value": false,
+    "default": false,
+    "name": "verifiedWhereDescription",
+    "revisions": []
+  },
+  "verifiedWhereOther": {
+    "type": "checkbox",
+    "template": true,
+    "reset": true,
+    "requires": [
+      "_platform=website"
+    ],
+    "value": false,
+    "default": false,
+    "name": "verifiedWhereOther",
+    "revisions": []
+  },
+  "verifiedWhereInfo": {
+    "type": "container",
+    "style": "formContainerQuad",
+    "elements": [
+      "verifiedWhereLabel",
+      "verifiedWhereImage",
+      "verifiedWhereDescription",
+      "verifiedWhereOther"
+    ],
+    "reset": true,
+    "template": true,
+    "requires": [
+      "verificationOption",
+      "_extended"
+    ],
+    "name": "verifiedWhereInfo",
+    "hidden": true
+  },
+  "verifiedScreenshotName": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "verifiedScreenshotName",
+    "revisions": []
+  },
+  "verifiedLongInfo": {
+    "elements": [
+      "verifiedScreenshotName"
+    ],
+    "type": "container",
+    "style": "formContainerSingle",
+    "requires": [
+      "verificationOption",
+      "_extended"
+    ],
+    "template": true,
+    "reset": true,
+    "name": "verifiedLongInfo",
+    "hidden": true
+  },
+  "dateRefered": {
+    "type": "text",
+    "template": true,
+    "reset": true,
+    "value": "",
+    "default": "",
+    "name": "dateRefered",
+    "revisions": []
+  },
+  "referedTo": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "tobaccoTeam",
+      "vapingTeam"
+    ],
+    "value": "",
+    "reset": true,
+    "template": true,
+    "default": "",
+    "name": "referedTo",
+    "revisions": []
+  },
+  "referalComments": {
+    "type": "text",
+    "template": true,
+    "reset": true,
+    "value": "",
+    "default": "",
+    "name": "referalComments",
+    "revisions": []
+  },
+  "referalCriteria": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "onProductNC",
+      "LackOfCooperationFromRP",
+      "DeemedHighPriority"
+    ],
+    "value": "",
+    "reset": true,
+    "template": true,
+    "default": "",
+    "name": "referalCriteria",
+    "revisions": []
+  },
+  "referalContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "referalHeader",
+      "referalCriteria",
+      "referedTo",
+      "dateRefered",
+      "referalComments"
+    ],
+    "type": "container",
+    "template": true,
+    "requires": [
+      "referalOption",
+      "_extended"
+    ],
+    "name": "referalContainer",
+    "hidden": true
+  },
+  "followUpContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "followUpHeader",
+      "callDate",
+      "wlSentDate"
+    ],
+    "type": "container",
+    "requires": [
+      "extended"
+    ],
+    "name": "followUpContainer",
+    "hidden": true
+  },
+  "wlSentDate": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "wlSentDate",
+    "revisions": []
+  },
+  "action": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "noAction",
+      "compliancePromotion",
+      "warningLetter"
+    ],
+    "template": true,
+    "reset": true,
+    "value": "",
+    "requires": [
+      "_extended"
+    ],
+    "default": "",
+    "name": "action",
+    "revisions": [],
+    "hidden": true
+  },
+  "heading": {
+    "style": "formTitle",
+    "type": "heading",
+    "name": "heading"
+  },
+  "headingImage": {
+    "src": "header",
+    "alt": "GoC Header",
+    "style": "float:left;width:220px;padding:5px",
+    "type": "image",
+    "name": "headingImage"
+  },
+  "frontMatter": {
+    "style": "formContainerSingle",
+    "elements": [
+      "heading",
+      "headingImage"
+    ],
+    "type": "container",
+    "name": "frontMatter"
+  },
+  "activityInformationHeading": {
+    "style": "subsectionHeading",
+    "type": "heading",
+    "name": "activityInformationHeading"
+  },
+  "activityNumber": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "activityNumber",
+    "revisions": []
+  },
+  "inspectionDate": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "inspectionDate",
+    "revisions": []
+  },
+  "inspector": {
+    "type": "text",
+    "autocomplete": [
+      "inspectors"
+    ],
+    "value": "",
+    "default": "",
+    "name": "inspector",
+    "revisions": []
+  },
+  "inspectionLocation": {
+    "type": "option",
+    "options": [
+      "inOffice",
+      "elsewhere"
+    ],
+    "value": "inOffice",
+    "default": "inOffice",
+    "name": "inspectionLocation",
+    "revisions": []
+  },
+  "requestSecondaryReview": {
+    "type": "option",
+    "options": [
+      "no",
+      "yes"
+    ],
+    "value": "no",
+    "default": "no",
+    "name": "requestSecondaryReview",
+    "revisions": []
+  },
+  "stream": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "A",
+      "B1",
+      "B2",
+      "C",
+      "D",
+      "H"
+    ],
+    "value": "",
+    "default": "",
+    "name": "stream",
+    "revisions": []
+  },
+  "stage": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "initialInspection",
+      "continuedNonComplianceInspection"
+    ],
+    "value": "initialInspection",
+    "default": "initialInspection",
+    "name": "stage",
+    "revisions": []
+  },
+  "reason": {
+    "type": "option",
+    "value": "planned",
+    "options": [
+      "#choose",
+      "planned",
+      "complaint"
+    ],
+    "default": "planned",
+    "name": "reason",
+    "revisions": []
+  },
+  "activityInformationTCIMSContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "activityNumber",
+      "inspectionDate",
+      "inspector",
+      "inspectionLocation",
+      "stream",
+      "stage",
+      "reason"
+    ],
+    "type": "container",
+    "name": "activityInformationTCIMSContainer"
+  },
+  "activityInformationURLContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "nameOfEstablishment",
+      "url"
+    ],
+    "type": "container",
+    "name": "activityInformationURLContainer"
+  },
+  "activityInformationContainer": {
+    "elements": [
+      "activityInformationHeading",
+      "activityInformationTCIMSContainer"
+    ],
+    "type": "container",
+    "name": "activityInformationContainer"
+  },
+  "nameOfEstablishment": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "nameOfEstablishment",
+    "revisions": []
+  },
+  "url": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "url",
+    "revisions": []
+  },
+  "establishmentInformationURLContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "nameOfEstablishment",
+      "url"
+    ],
+    "type": "container",
+    "name": "establishmentInformationURLContainer"
+  },
+  "ownerName": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "ownerName",
+    "revisions": []
+  },
+  "emailAddress": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "emailAddress",
+    "revisions": []
+  },
+  "addressOfEstablishment": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "addressOfEstablishment",
+    "revisions": []
+  },
+  "agmType": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "noAGM",
+      "warningAGM",
+      "vvaAGM",
+      "eavsAGM"
+    ],
+    "value": "",
+    "default": "",
+    "name": "agmType",
+    "revisions": []
+  },
+  "platform": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "website",
+      "facebook",
+      "instagram",
+      "youtube",
+      "twitter",
+      "snapchat",
+      "other"
+    ],
+    "value": "website",
+    "default": "website",
+    "name": "platform",
+    "revisions": []
+  },
+  "onlineOnly": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "yes",
+      "no"
+    ],
+    "value": "",
+    "default": "",
+    "name": "onlineOnly",
+    "revisions": []
+  },
+  "physicalPickupAddress": {
+    "type": "text",
+    "hovers": [
+      "physicalPickupAddressHover"
+    ],
+    "value": "",
+    "default": "",
+    "name": "physicalPickupAddress",
+    "revisions": []
+  },
+  "shippingCompany": {
+    "type": "text",
+    "hovers": [
+      "shippingCompanyHover"
+    ],
+    "value": "",
+    "default": "",
+    "name": "shippingCompany",
+    "revisions": []
+  },
+  "establishmentInformationOtherContainer": {
+    "style": "formContainerDouble",
+    "elements": [
+      "ownerName",
+      "emailAddress",
+      "platform",
+      "onlineOnly",
+      "agmType",
+      "shippingCompany"
+    ],
+    "type": "container",
+    "name": "establishmentInformationOtherContainer"
+  },
+  "establishmentInformationAddressContainer": {
+    "style": "formContainerSingle",
+    "elements": [
+      "addressOfEstablishment"
+    ],
+    "type": "container",
+    "name": "establishmentInformationAddressContainer"
+  },
+  "environmentalScanContainer": {
+    "style": "formContainerSingle",
+    "elements": [
+      "environmentalScanHeader",
+      "establishmentInformationURLContainer",
+      "establishmentInformationOtherContainer",
+      "establishmentInformationAddressContainer",
+      "whoisContainer",
+      "addWhoisScreenshot"
+    ],
+    "type": "container",
+    "name": "environmentalScanContainer"
+  },
+  "addWhoisScreenshot": {
+    "name": "addWhoisScreenshot",
+    "style": "screenshotButton",
+    "action": "passDataToCallback",
+    "type": "button",
+    "args": [
+      "injectScreenshot",
+      [
+        "screenshotNamesOfWhois",
+        "screenshotNamesOfWhoisContainer",
+        "whois"
+      ]
+    ]
+  },
+  "screenshotNamesOfWhoisInfo": {
+    "name": "screenshotNamesOfWhoisInfo",
+    "style": "service-item",
+    "type": "info"
+  },
+  "screenshotNamesOfWhois": {
+    "name": "screenshotNamesOfWhois",
+    "style": "screenshotName",
+    "type": "text",
+    "value": "",
+    "default": "",
+    "revisions": []
+  },
+  "screenshotNamesOfWhoisContainer": {
+    "name": "screenshotNamesOfWhoisContainer",
+    "elements": [
+      "screenshotNamesOfWhois"
+    ],
+    "type": "container"
+  },
+  "whoisContainer": {
+    "name": "whoisContainer",
+    "style": "formContainerSingle",
+    "elements": [
+      "screenshotNamesOfWhoisInfo",
+      "screenshotNamesOfWhoisContainer"
+    ],
+    "type": "container"
+  },
+  "attestationDescription": {
+    "type": "info",
+    "name": "attestationDescription"
+  },
+  "attestationCheckbox": {
+    "type": "checkbox",
+    "value": false,
+    "default": false,
+    "name": "attestationCheckbox",
+    "revisions": []
+  },
+  "attestationContainer": {
+    "style": "single",
+    "elements": [
+      "attestationHeader",
+      "attestationDescription",
+      "attestationCheckbox"
+    ],
+    "type": "container",
+    "name": "attestationContainer"
+  },
+  "addAssessment": {
+    "type": "button",
+    "action": "inject",
+    "style": "bigBoldButtonText",
+    "args": [
+      "assessment",
+      "assessments",
+      "undefined",
+      "undefined",
+      "",
+      "checkCompletion"
+    ],
+    "name": "addAssessment"
+  },
+  "assessments": {
+    "type": "container",
+    "style": "",
+    "requires": [
+      "attestationCheckbox"
+    ],
+    "elements": [
+      "assessmentsHeading",
+      "addAssessment"
+    ],
+    "name": "assessments",
+    "hidden": true
+  },
+  "assessmentHeading": {
+    "name": "assessmentHeading",
+    "style": "subheading",
+    "type": "heading"
+  },
+  "assessmentHeadings": {
+    "name": "assessmentHeadings",
+    "type": "TCIMSAssessmentHeading"
+  },
+  "assessmentBrandName": {
+    "type": "text",
+    "required": true,
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentBrandName",
+    "revisions": []
+  },
+  "assessmentProductInfo": {
+    "type": "text",
+    "required": true,
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentProductInfo",
+    "revisions": []
+  },
+  "assessmentManufacturer": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentManufacturer",
+    "revisions": []
+  },
+  "assessmentFlavour": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentFlavour",
+    "revisions": []
+  },
+  "assessmentOtherInfo": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentOtherInfo",
+    "revisions": []
+  },
+  "assessmentURL": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentURL",
+    "revisions": []
+  },
+  "assessmentType": {
+    "type": "option",
+    "options": [
+      "#choose",
+      "vapingAssessment",
+      "tobaccoAssessment"
+    ],
+    "value": "vapingAssessment",
+    "template": true,
+    "reset": true,
+    "default": "vapingAssessment",
+    "name": "assessmentType",
+    "revisions": []
+  },
+  "productInfo": {
+    "elements": [
+      "assessmentType",
+      "assessmentBrandName",
+      "assessmentFlavour",
+      "assessmentProductInfo",
+      "assessmentOtherInfo",
+      "assessmentURL"
+    ],
+    "type": "container",
+    "style": "formContainerTriple",
+    "name": "productInfo"
+  },
+  "assessmentScreenshotName": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentScreenshotName",
+    "revisions": []
+  },
+  "longInfo": {
+    "elements": [
+      "assessmentScreenshotName"
+    ],
+    "type": "container",
+    "style": "formContainerSingle",
+    "name": "longInfo"
+  },
+  "assessmentComments": {
+    "type": "text",
+    "reset": true,
+    "value": "",
+    "template": true,
+    "default": "",
+    "name": "assessmentComments",
+    "revisions": []
+  },
+  "assessmentCommentsContainer": {
+    "elements": [
+      "assessmentComments"
+    ],
+    "type": "container",
+    "style": "formContainerSingle",
+    "name": "assessmentCommentsContainer"
+  },
+  "where": {
+    "type": "info",
+    "name": "where"
+  },
+  "whereLabel": {
+    "type": "checkbox",
+    "template": true,
+    "value": false,
+    "default": false,
+    "name": "whereLabel",
+    "revisions": []
+  },
+  "whereImage": {
+    "type": "checkbox",
+    "template": true,
+    "value": false,
+    "default": false,
+    "name": "whereImage",
+    "revisions": []
+  },
+  "whereDescription": {
+    "type": "checkbox",
+    "template": true,
+    "value": false,
+    "default": false,
+    "name": "whereDescription",
+    "revisions": []
+  },
+  "whereOther": {
+    "type": "checkbox",
+    "template": true,
+    "requires": [
+      "_platform=website"
+    ],
+    "value": false,
+    "default": false,
+    "name": "whereOther",
+    "revisions": []
+  },
+  "whereInfo": {
+    "type": "container",
+    "style": "formContainerQuad",
+    "elements": [
+      "whereLabel",
+      "whereImage",
+      "whereDescription",
+      "whereOther"
+    ],
+    "reset": true,
+    "template": true,
+    "name": "whereInfo"
+  },
+  "vapingNonCompliance": {
+    "requires": [
+      "assessmentType=vapingAssessment",
+      "priorityNonCompliance"
+    ],
+    "options": [
+      "#choose",
+      "tvpa 30.1-1",
+      "tvpa 30.1-2",
+      "tvpa 30.2",
+      "tvpa 30.21(1)",
+      "tvpa 30.41",
+      "tvpa 30.46(1)",
+      "tvpa 30.48(1)",
+      "vppr 2(1)"
+    ],
+    "value": "",
+    "type": "option",
+    "default": "",
+    "name": "vapingNonCompliance",
+    "revisions": []
+  },
+  "flavourCategory": {
+    "type": "option",
+    "template": true,
+    "options": [
+      "#choose",
+      "confectionery",
+      "dessert",
+      "cannabis",
+      "softDrink",
+      "energyDrink"
+    ],
+    "requires": [
+      "vapingNonCompliance=tvpa 30.48(1)"
+    ],
+    "name": "flavourCategory",
+    "revisions": [],
+    "hidden": true,
+    "value": ""
+  },
+  "flavourCategory2": {
+    "type": "option",
+    "template": true,
+    "hovers": [
+      "flavourCategory2Description"
+    ],
+    "options": [
+      "#opt",
+      "confectionery",
+      "dessert",
+      "cannabis",
+      "softDrink",
+      "energyDrink"
+    ],
+    "requires": [
+      "vapingNonCompliance=tvpa 30.48(1)",
+      "_threeFlavours",
+      "flavourCategory"
+    ],
+    "name": "flavourCategory2",
+    "revisions": [],
+    "hidden": true,
+    "value": ""
+  },
+  "flavourCategory3": {
+    "type": "option",
+    "template": true,
+    "hovers": [
+      "flavourCategory3Description"
+    ],
+    "options": [
+      "#opt",
+      "confectionery",
+      "dessert",
+      "cannabis",
+      "softDrink",
+      "energyDrink"
+    ],
+    "requires": [
+      "vapingNonCompliance=tvpa 30.48(1)",
+      "_threeFlavours",
+      "flavourCategory2"
+    ],
+    "name": "flavourCategory3",
+    "revisions": [],
+    "hidden": true,
+    "value": ""
+  },
+  "tobaccoNonCompliance": {
+    "requires": [
+      "assessmentType=tobaccoAssessment",
+      "priorityNonCompliance"
+    ],
+    "options": [
+      "#choose",
+      "tvpa 9.1(1)",
+      "tvpa 9.1(2)",
+      "tvpa 20.1(b)",
+      "tvpa 21(1)",
+      "tvpa 22(1)",
+      "tvpa 23.1(1)",
+      "tvpa 23.3",
+      "tvpa 24(1)",
+      "tvpa 24(2)",
+      "tvpa 27",
+      "tvpa 29",
+      "tpaplr 10(1)",
+      "tpaplr 30(1)(b)",
+      "tpaplr 40",
+      "tpaplr 87(1)",
+      "tpaplr 88(1)",
+      "tpaplr 90(2)",
+      "tpaplr 91(1)"
+    ],
+    "type": "option",
+    "name": "tobaccoNonCompliance",
+    "revisions": [],
+    "hidden": true,
+    "value": ""
+  },
+  "deleteWrapper": {
+    "type": "container",
+    "elements": [
+      "duplicate",
+      "delete"
+    ],
+    "style": "centering",
+    "name": "deleteWrapper"
+  },
+  "delete": {
+    "type": "button",
+    "action": "passDataToCallback",
+    "style": "smallBoldButtonText",
+    "args": [
+      "hideAssessment",
+      [
+        "selfid"
+      ]
+    ],
+    "name": "delete"
+  },
+  "duplicate": {
+    "type": "button",
+    "action": "passDataToCallback",
+    "style": "smallBoldButtonText",
+    "args": [
+      "duplicateAssessment",
+      [
+        "selfid"
+      ]
+    ],
+    "name": "duplicate"
+  },
+  "flavourContainer": {
+    "type": "container",
+    "style": "formContainerTriple",
+    "elements": [
+      "flavourCategory",
+      "flavourCategory2",
+      "flavourCategory3"
+    ],
+    "name": "flavourContainer"
+  },
+  "nonCompliantSectionContainer": {
+    "type": "container",
+    "style": "formContainerSingle",
+    "elements": [
+      "priorityNonCompliance",
+      "otherNCSection",
+      "vapingNonCompliance",
+      "tobaccoNonCompliance",
+      "flavourContainer"
+    ],
+    "name": "nonCompliantSectionContainer"
+  },
+  "otherNCSection": {
+    "type": "text",
+    "unless": [
+      "priorityNonCompliance"
+    ],
+    "autocomplete": [
+      "act"
+    ],
+    "value": "",
+    "default": "",
+    "name": "otherNCSection",
+    "revisions": [],
+    "hidden": true
+  },
+  "priorityNonCompliance": {
+    "type": "checkbox",
+    "value": true,
+    "style": "padding-top:10px;",
+    "default": true,
+    "name": "priorityNonCompliance",
+    "revisions": []
+  },
+  "assessment": {
+    "name": "assessment",
+    "elements": [
+      "assessmentHeading",
+      "longInfo",
+      "productInfo",
+      "where",
+      "whereInfo",
+      "nonCompliantSectionContainer",
+      "assessmentCommentsContainer",
+      "extendedOptions",
+      "verifiedHeader",
+      "verifiedLongInfo",
+      "verifiedWhere",
+      "verifiedWhereInfo",
+      "referalContainer",
+      "action",
+      "deleteWrapper"
+    ],
+    "type": "container",
+    "style": "assessment dontBreak"
+  },
+  "commentbox": {
+    "type": "comments",
+    "reset": true,
+    "dontlock": true,
+    "value": "",
+    "default": "",
+    "name": "commentbox",
+    "revisions": []
+  },
+  "comments": {
+    "elements": [
+      "commentboxHeading",
+      "commentbox"
+    ],
+    "style": "dontBreak newPage",
+    "type": "container",
+    "name": "comments"
+  },
+  "formType": {
+    "type": "data",
+    "value": "O26",
+    "default": "O26",
+    "name": "formType"
+  },
+  "fileNameStructure": {
+    "type": "data",
+    "value": [
+      {
+        "text": "OPIV",
+        "str": "OPIV"
+      },
+      {
+        "data": "nameOfEstablishment",
+        "limit": "30",
+        "str": ""
+      },
+      {
+        "data": "inspectionDate",
+        "str": ""
+      },
+      {
+        "text": ".html",
+        "str": ".html"
+      }
+    ],
+    "default": [
+      {
+        "text": "OPIV",
+        "str": "OPIV"
+      },
+      {
+        "data": "nameOfEstablishment",
+        "limit": "30",
+        "str": ""
+      },
+      {
+        "data": "inspectionDate",
+        "str": ""
+      },
+      {
+        "text": ".html",
+        "str": ".html"
+      }
+    ],
+    "name": "fileNameStructure"
+  },
+  "activityStatus": {
+    "type": "data",
+    "value": "ongoing",
+    "default": "ongoing",
+    "name": "activityStatus"
+  },
+  "title": {
+    "type": "data",
+    "value": "title",
+    "default": "title",
+    "name": "title"
+  },
+  "navbarContents": {
+    "name": "navbarContents",
+    "type": "data",
+    "value": [
+      "load",
+      "save",
+      "_export",
+      "toggle",
+      "exportTable",
+      "appendixTable",
+      "forms",
+      "language"
+    ],
+    "default": [
+      "load",
+      "save",
+      "_export",
+      "toggle",
+      "exportTable",
+      "appendixTable",
+      "forms",
+      "language"
+    ]
+  },
+  "completedByHeading": {
+    "name": "completedByHeading",
+    "type": "heading"
+  },
+  "name": {
+    "type": "text",
+    "locked": true,
+    "value": "",
+    "default": "",
+    "name": "name",
+    "revisions": []
+  },
+  "badgeNumber": {
+    "type": "text",
+    "value": "",
+    "default": "",
+    "name": "badgeNumber",
+    "revisions": []
+  },
+  "dateSigned": {
+    "type": "text",
+    "locked": true,
+    "value": "",
+    "default": "",
+    "name": "dateSigned",
+    "revisions": []
+  },
+  "signatureBox": {
+    "scope": "main",
+    "type": "signature",
+    "value": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8sAAAEsCAYAAAD0LyG8AAAEgElEQVR4nO3BMQEAAADCoPVPbQsvoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4G8m7AAGJY7VfAAAAAElFTkSuQmCC",
+    "revisions": [],
+    "default": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAA8sAAAEsCAYAAAD0LyG8AAAEgElEQVR4nO3BMQEAAADCoPVPbQsvoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4G8m7AAGJY7VfAAAAAElFTkSuQmCC",
+    "name": "signatureBox"
+  },
+  "completedBy": {
+    "elements": [
+      "completedByHeading",
+      "name",
+      "badgeNumber",
+      "dateSigned",
+      "signatureBox"
+    ],
+    "style": "formContainerDouble",
+    "type": "container",
+    "name": "completedBy"
+  },
+  "root": {
+    "name": "root",
+    "elements": [
+      "frontMatter",
+      "activityInformationContainer",
+      "verificationContainer",
+      "environmentalScanContainer",
+      "attestationContainer",
+      "assessments",
+      "comments",
+      "followUpContainer"
+    ],
+    "type": "container",
+    "style": "formBaseContainer"
+  },
+  "referalHeader": {
+    "name": "referalHeader",
+    "type": "heading"
+  },
+  "followUpHeader": {
+    "name": "followUpHeader",
+    "type": "heading"
+  },
+  "environmentalScanHeader": {
+    "name": "environmentalScanHeader",
+    "type": "heading"
+  },
+  "attestationHeader": {
+    "name": "attestationHeader",
+    "type": "heading"
+  },
+  "assessmentsHeading": {
+    "name": "assessmentsHeading",
+    "type": "heading"
+  },
+  "commentboxHeading": {
+    "name": "commentboxHeading",
+    "type": "heading"
+  },
+  "null": {
+    "name": "null",
+    "type": "null"
+  }
+}
+</div></body></html>
+<div id="hash" style="display:none;">40678a0776198453a04183b1d34764d297047ae8da56f9c2595506f004ed6973</div>

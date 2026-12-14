@@ -1,0 +1,1145 @@
+{
+	"ONLINE_2026": {
+		"saveData": {
+			"$0_assessmentHeading": {
+				"name": "$0_assessmentHeading",
+				"style": "subheading",
+				"type": "heading",
+				"count": 1
+			},
+			"$0_assessmentScreenshotName": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentScreenshotName",
+				"revisions": []
+			},
+			"$0_longInfo": {
+				"elements": [
+					"$0_assessmentScreenshotName"
+				],
+				"type": "container",
+				"style": "formContainerSingle",
+				"name": "$0_longInfo"
+			},
+			"$0_assessmentType": {
+				"type": "option",
+				"options": [
+					"#choose",
+					"vapingAssessment",
+					"tobaccoAssessment"
+				],
+				"value": "vapingAssessment",
+				"reset": true,
+				"default": "vapingAssessment",
+				"name": "$0_assessmentType",
+				"revisions": []
+			},
+			"$0_assessmentBrandName": {
+				"type": "text",
+				"required": true,
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentBrandName",
+				"revisions": []
+			},
+			"$0_assessmentFlavour": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentFlavour",
+				"revisions": []
+			},
+			"$0_assessmentProductInfo": {
+				"type": "text",
+				"required": true,
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentProductInfo",
+				"revisions": []
+			},
+			"$0_assessmentOtherInfo": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentOtherInfo",
+				"revisions": []
+			},
+			"$0_assessmentURL": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentURL",
+				"revisions": []
+			},
+			"$0_productInfo": {
+				"elements": [
+					"$0_assessmentType",
+					"$0_assessmentBrandName",
+					"$0_assessmentFlavour",
+					"$0_assessmentProductInfo",
+					"$0_assessmentOtherInfo",
+					"$0_assessmentURL"
+				],
+				"type": "container",
+				"style": "formContainerTriple",
+				"name": "$0_productInfo"
+			},
+			"$0_where": {
+				"type": "info",
+				"name": "$0_where"
+			},
+			"$0_whereLabel": {
+				"type": "checkbox",
+				"value": false,
+				"default": false,
+				"name": "$0_whereLabel",
+				"revisions": []
+			},
+			"$0_whereImage": {
+				"type": "checkbox",
+				"value": false,
+				"default": false,
+				"name": "$0_whereImage",
+				"revisions": []
+			},
+			"$0_whereDescription": {
+				"type": "checkbox",
+				"value": false,
+				"default": false,
+				"name": "$0_whereDescription",
+				"revisions": []
+			},
+			"$0_whereOther": {
+				"type": "checkbox",
+				"requires": [
+					"$0__platform=website"
+				],
+				"value": false,
+				"default": false,
+				"name": "$0_whereOther",
+				"revisions": []
+			},
+			"$0_whereInfo": {
+				"type": "container",
+				"style": "formContainerQuad",
+				"elements": [
+					"$0_whereLabel",
+					"$0_whereImage",
+					"$0_whereDescription",
+					"$0_whereOther"
+				],
+				"reset": true,
+				"name": "$0_whereInfo"
+			},
+			"$0_priorityNonCompliance": {
+				"type": "checkbox",
+				"value": true,
+				"style": "padding-top:10px;",
+				"default": true,
+				"name": "$0_priorityNonCompliance",
+				"revisions": []
+			},
+			"$0_otherNCSection": {
+				"type": "text",
+				"unless": [
+					"$0_priorityNonCompliance"
+				],
+				"autocomplete": [
+					"act"
+				],
+				"value": "",
+				"default": "",
+				"name": "$0_otherNCSection",
+				"revisions": [],
+				"hidden": true
+			},
+			"$0_vapingNonCompliance": {
+				"requires": [
+					"$0_assessmentType=vapingAssessment",
+					"$0_priorityNonCompliance"
+				],
+				"options": [
+					"#choose",
+					"tvpa 30.1-1",
+					"tvpa 30.1-2",
+					"tvpa 30.2",
+					"tvpa 30.21(1)",
+					"tvpa 30.41",
+					"tvpa 30.46(1)",
+					"tvpa 30.48(1)",
+					"vppr 2(1)"
+				],
+				"value": "",
+				"type": "option",
+				"default": "",
+				"name": "$0_vapingNonCompliance",
+				"revisions": []
+			},
+			"$0_tobaccoNonCompliance": {
+				"requires": [
+					"$0_assessmentType=tobaccoAssessment",
+					"$0_priorityNonCompliance"
+				],
+				"options": [
+					"#choose",
+					"tvpa 9.1(1)",
+					"tvpa 9.1(2)",
+					"tvpa 20.1(b)",
+					"tvpa 21(1)",
+					"tvpa 22(1)",
+					"tvpa 23.1(1)",
+					"tvpa 23.3",
+					"tvpa 24(1)",
+					"tvpa 24(2)",
+					"tvpa 27",
+					"tvpa 29",
+					"tpaplr 10(1)",
+					"tpaplr 30(1)(b)",
+					"tpaplr 40",
+					"tpaplr 87(1)",
+					"tpaplr 88(1)",
+					"tpaplr 90(2)",
+					"tpaplr 91(1)"
+				],
+				"type": "option",
+				"name": "$0_tobaccoNonCompliance",
+				"revisions": [],
+				"hidden": true,
+				"value": ""
+			},
+			"$0_flavourCategory": {
+				"type": "option",
+				"options": [
+					"#choose",
+					"confectionery",
+					"dessert",
+					"cannabis",
+					"softDrink",
+					"energyDrink"
+				],
+				"requires": [
+					"$0_vapingNonCompliance=tvpa 30.48(1)"
+				],
+				"name": "$0_flavourCategory",
+				"revisions": [],
+				"hidden": true,
+				"value": ""
+			},
+			"$0_flavourCategory2": {
+				"type": "option",
+				"hovers": [
+					"flavourCategory2Description"
+				],
+				"options": [
+					"#opt",
+					"confectionery",
+					"dessert",
+					"cannabis",
+					"softDrink",
+					"energyDrink"
+				],
+				"requires": [
+					"$0_vapingNonCompliance=tvpa 30.48(1)",
+					"$0__threeFlavours",
+					"$0_flavourCategory"
+				],
+				"name": "$0_flavourCategory2",
+				"revisions": [],
+				"hidden": true,
+				"value": ""
+			},
+			"$0_flavourCategory3": {
+				"type": "option",
+				"hovers": [
+					"flavourCategory3Description"
+				],
+				"options": [
+					"#opt",
+					"confectionery",
+					"dessert",
+					"cannabis",
+					"softDrink",
+					"energyDrink"
+				],
+				"requires": [
+					"$0_vapingNonCompliance=tvpa 30.48(1)",
+					"$0__threeFlavours",
+					"$0_flavourCategory2"
+				],
+				"name": "$0_flavourCategory3",
+				"revisions": [],
+				"hidden": true,
+				"value": ""
+			},
+			"$0_flavourContainer": {
+				"type": "container",
+				"style": "formContainerTriple",
+				"elements": [
+					"$0_flavourCategory",
+					"$0_flavourCategory2",
+					"$0_flavourCategory3"
+				],
+				"name": "$0_flavourContainer"
+			},
+			"$0_nonCompliantSectionContainer": {
+				"type": "container",
+				"style": "formContainerSingle",
+				"elements": [
+					"$0_priorityNonCompliance",
+					"$0_otherNCSection",
+					"$0_vapingNonCompliance",
+					"$0_tobaccoNonCompliance",
+					"$0_flavourContainer"
+				],
+				"name": "$0_nonCompliantSectionContainer"
+			},
+			"$0_assessmentComments": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_assessmentComments",
+				"revisions": []
+			},
+			"$0_assessmentCommentsContainer": {
+				"elements": [
+					"$0_assessmentComments"
+				],
+				"type": "container",
+				"style": "formContainerSingle",
+				"name": "$0_assessmentCommentsContainer"
+			},
+			"$0_referalOption": {
+				"type": "checkbox",
+				"reset": true,
+				"value": false,
+				"default": false,
+				"name": "$0_referalOption",
+				"revisions": []
+			},
+			"$0_verificationOption": {
+				"type": "checkbox",
+				"reset": true,
+				"value": false,
+				"default": false,
+				"name": "$0_verificationOption",
+				"revisions": []
+			},
+			"$0_extendedOptions": {
+				"type": "container",
+				"style": "formContainerDouble",
+				"elements": [
+					"$0_referalOption",
+					"$0_verificationOption"
+				],
+				"requires": [
+					"$0__extended"
+				],
+				"name": "$0_extendedOptions",
+				"hidden": true
+			},
+			"$0_verifiedHeader": {
+				"type": "heading",
+				"requires": [
+					"$0_verificationOption",
+					"$0__extended"
+				],
+				"name": "$0_verifiedHeader",
+				"hidden": true
+			},
+			"$0_verifiedScreenshotName": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_verifiedScreenshotName",
+				"revisions": []
+			},
+			"$0_verifiedLongInfo": {
+				"elements": [
+					"$0_verifiedScreenshotName"
+				],
+				"type": "container",
+				"style": "formContainerSingle",
+				"requires": [
+					"$0_verificationOption",
+					"$0__extended"
+				],
+				"reset": true,
+				"name": "$0_verifiedLongInfo",
+				"hidden": true
+			},
+			"$0_verifiedWhere": {
+				"type": "info",
+				"requires": [
+					"$0_verificationOption",
+					"$0__extended"
+				],
+				"name": "$0_verifiedWhere",
+				"hidden": true
+			},
+			"$0_verifiedWhereLabel": {
+				"type": "checkbox",
+				"reset": true,
+				"value": false,
+				"default": false,
+				"name": "$0_verifiedWhereLabel",
+				"revisions": []
+			},
+			"$0_verifiedWhereImage": {
+				"type": "checkbox",
+				"reset": true,
+				"value": false,
+				"default": false,
+				"name": "$0_verifiedWhereImage",
+				"revisions": []
+			},
+			"$0_verifiedWhereDescription": {
+				"type": "checkbox",
+				"reset": true,
+				"value": false,
+				"default": false,
+				"name": "$0_verifiedWhereDescription",
+				"revisions": []
+			},
+			"$0_verifiedWhereOther": {
+				"type": "checkbox",
+				"reset": true,
+				"requires": [
+					"$0__platform=website"
+				],
+				"value": false,
+				"default": false,
+				"name": "$0_verifiedWhereOther",
+				"revisions": []
+			},
+			"$0_verifiedWhereInfo": {
+				"type": "container",
+				"style": "formContainerQuad",
+				"elements": [
+					"$0_verifiedWhereLabel",
+					"$0_verifiedWhereImage",
+					"$0_verifiedWhereDescription",
+					"$0_verifiedWhereOther"
+				],
+				"reset": true,
+				"requires": [
+					"$0_verificationOption",
+					"$0__extended"
+				],
+				"name": "$0_verifiedWhereInfo",
+				"hidden": true
+			},
+			"$0_referalHeader": {
+				"name": "$0_referalHeader",
+				"type": "heading"
+			},
+			"$0_referalCriteria": {
+				"type": "option",
+				"options": [
+					"#choose",
+					"onProductNC",
+					"LackOfCooperationFromRP",
+					"DeemedHighPriority"
+				],
+				"value": "",
+				"reset": true,
+				"default": "",
+				"name": "$0_referalCriteria",
+				"revisions": []
+			},
+			"$0_referedTo": {
+				"type": "option",
+				"options": [
+					"#choose",
+					"tobaccoTeam",
+					"vapingTeam"
+				],
+				"value": "",
+				"reset": true,
+				"default": "",
+				"name": "$0_referedTo",
+				"revisions": []
+			},
+			"$0_dateRefered": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_dateRefered",
+				"revisions": []
+			},
+			"$0_referalComments": {
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"default": "",
+				"name": "$0_referalComments",
+				"revisions": []
+			},
+			"$0_referalContainer": {
+				"style": "formContainerDouble",
+				"elements": [
+					"$0_referalHeader",
+					"$0_referalCriteria",
+					"$0_referedTo",
+					"$0_dateRefered",
+					"$0_referalComments"
+				],
+				"type": "container",
+				"requires": [
+					"$0_referalOption",
+					"$0__extended"
+				],
+				"name": "$0_referalContainer",
+				"hidden": true
+			},
+			"$0_action": {
+				"type": "option",
+				"options": [
+					"#choose",
+					"noAction",
+					"compliancePromotion",
+					"warningLetter"
+				],
+				"reset": true,
+				"value": "",
+				"requires": [
+					"$0__extended"
+				],
+				"default": "",
+				"name": "$0_action",
+				"revisions": [],
+				"hidden": true
+			},
+			"$0_duplicate": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"duplicateAssessment",
+					[
+						"selfid"
+					]
+				],
+				"name": "$0_duplicate"
+			},
+			"$0_delete": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"hideAssessment",
+					[
+						"selfid"
+					]
+				],
+				"name": "$0_delete"
+			},
+			"$0_deleteWrapper": {
+				"type": "container",
+				"elements": [
+					"$0_duplicate",
+					"$0_delete"
+				],
+				"style": "centering",
+				"name": "$0_deleteWrapper"
+			},
+			"$0_assessment": {
+				"name": "$0_assessment",
+				"elements": [
+					"$0_assessmentHeading",
+					"$0_longInfo",
+					"$0_productInfo",
+					"$0_where",
+					"$0_whereInfo",
+					"$0_nonCompliantSectionContainer",
+					"$0_assessmentCommentsContainer",
+					"$0_extendedOptions",
+					"$0_verifiedHeader",
+					"$0_verifiedLongInfo",
+					"$0_verifiedWhere",
+					"$0_verifiedWhereInfo",
+					"$0_referalContainer",
+					"$0_action",
+					"$0_deleteWrapper"
+				],
+				"type": "container",
+				"style": "assessment dontBreak"
+			}
+		},
+		"html_string": "<div class=\"containerSegment container gridContainerElement gridContainer assessment dontBreak visible nohighlight\" id=\"$0_assessment\" value=\"undefined\"><div class=\"container gridHeading headingElement subheading visible nohighlight\" id=\"$0_assessmentHeadingcontainer\"><div></div><h2 class=\"headingElement container gridHeading translation\" en=\" Assessment - 1\" fr=\" Évaluation - 1\"> Assessment - 1</h2></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight\" id=\"$0_longInfo\" value=\"undefined\"><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentScreenshotNamecontainer\"><label class=\"translation\" en=\"Name of Screenshot\" for=\"$0_assessmentScreenshotName\" fr=\"Nom de la capture d'écran\">Name of Screenshot</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentScreenshotName\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerTriple visible nohighlight\" id=\"$0_productInfo\" value=\"undefined\"><div class=\"optionElement container gridElement visible nohighlight\" id=\"$0_assessmentTypecontainer\"><label class=\"translation\" en=\"Product Being Assessed\" for=\"$0_assessmentType\" fr=\"Produit en cours d'évaluation\">Product Being Assessed</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_assessmentType\" onchange=\"FORMAPP.update(this);\" value=\"vapingAssessment\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\" Vaping Assessment\" fr=\"Évaluation vapotage\" selected=\"selected\" value=\"vapingAssessment\"> Vaping Assessment</option><option class=\"translation\" en=\" Tobacco Assessment\" fr=\"Évaluation tabac\" value=\"tobaccoAssessment\"> Tobacco Assessment</option></select></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentBrandNamecontainer\"><label class=\"translation\" en=\"Brand Name\" for=\"$0_assessmentBrandName\" fr=\"Nom de la marque\">Brand Name</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentBrandName\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentFlavourcontainer\"><label class=\"translation\" en=\"Flavour\" for=\"$0_assessmentFlavour\" fr=\"Arôme\">Flavour</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentFlavour\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentProductInfocontainer\"><label class=\"translation\" en=\"Product Information\" for=\"$0_assessmentProductInfo\" fr=\"Renseignements sur le produit \">Product Information</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentProductInfo\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentOtherInfocontainer\"><label class=\"translation\" en=\"Other Information\" for=\"$0_assessmentOtherInfo\" fr=\"Autres informations\">Other Information</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentOtherInfo\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentURLcontainer\"><label class=\"translation\" en=\"URL Where Screenshot was Taken\" for=\"$0_assessmentURL\" fr=\"URL où la capture d'écran a été prise\">URL Where Screenshot was Taken</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentURL\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div></div><div class=\"infoElement container gridElement visible nohighlight\" id=\"$0_wherecontainer\"><div class=\"infoSegment translation\" en=\"Where was the non-compliance observed?\" fr=\"Où le non-respect des règles a-t-il été constaté?\" id=\"$0_where\" value=\"undefined\"><div>Where was the non-compliance observed?</div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerQuad visible nohighlight\" id=\"$0_whereInfo\" value=\"undefined\"><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_whereLabelcontainer\"><div></div><label class=\"translation\" en=\"NC on Label\" for=\"$0_whereLabel\" fr=\"NC sur l'étiquette\">NC on Label</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_whereLabel\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_whereImagecontainer\"><div></div><label class=\"translation\" en=\"NC on Image\" for=\"$0_whereImage\" fr=\"NC dans l'image\">NC on Image</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_whereImage\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_whereDescriptioncontainer\"><div></div><label class=\"translation\" en=\"NC in Description\" for=\"$0_whereDescription\" fr=\"NC dans la description\">NC in Description</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_whereDescription\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_whereOthercontainer\"><div></div><label class=\"translation\" en=\"NC in Menu, Header, Banner etc\" for=\"$0_whereOther\" fr=\"NC dans le menu, l'en-tête, la bannière, etc.\">NC in Menu, Header, Banner etc</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_whereOther\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight\" id=\"$0_nonCompliantSectionContainer\" value=\"undefined\"><div class=\"checkboxElement container gridElement padding-top:10px; visible nohighlight\" id=\"$0_priorityNonCompliancecontainer\"><div></div><label class=\"translation\" en=\"Priority Non-Compliance\" for=\"$0_priorityNonCompliance\" fr=\"Non-conformité prioritaire\">Priority Non-Compliance</label><div class=\"checkNode\"><input checked=\"true\" class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_priorityNonCompliance\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"true\"/></div></div><div class=\"textElement container gridElement hidden nohighlight\" id=\"$0_otherNCSectioncontainer\"><label class=\"translation\" en=\"TVPA Non-Compliance\" for=\"$0_otherNCSection\" fr=\"Non-conformité LTPV\">TVPA Non-Compliance</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_otherNCSection\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"optionElement container gridElement visible nohighlight\" id=\"$0_vapingNonCompliancecontainer\"><label class=\"translation\" en=\"TVPA Non-Compliance\" for=\"$0_vapingNonCompliance\" fr=\"Non-conformité LTPV\">TVPA Non-Compliance</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_vapingNonCompliance\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"30.1 - Appeal to youth\" fr=\"LTPV 30.1 - Publicité attrayante pour les jeunes\" value=\"tvpa 30.1-1\">30.1 - Appeal to youth</option><option class=\"translation\" en=\"30.1 - ATY - Nicotine Content\" fr=\"LTPV 30.1 - PAJ - Teneur en nicotine\" value=\"tvpa 30.1-2\">30.1 - ATY - Nicotine Content</option><option class=\"translation\" en=\"30.2 - Lifestyle\" fr=\"LTPV 30.2 - Publicité de style de vie\" value=\"tvpa 30.2\">30.2 - Lifestyle</option><option class=\"translation\" en=\"30.21(1) - Testimonial or endorsement\" fr=\"LTPV 30.21(1) - Attestations et témoignages\" value=\"tvpa 30.21(1)\">30.21(1) - Testimonial or endorsement</option><option class=\"translation\" en=\"30.41 - Functions and Sensory Attributes\" fr=\"LTPV 30.41 - Propriétés sensorielles et fonctions\" value=\"tvpa 30.41\">30.41 - Functions and Sensory Attributes</option><option class=\"translation\" en=\"30.46(1) - Indication or Illustrations\" fr=\"LTPV 30.46(1) - Mention ou illustration\" value=\"tvpa 30.46(1)\">30.46(1) - Indication or Illustrations</option><option class=\"translation\" en=\"30.48(1) - Flavours\" fr=\"LTPV 30.48(1) - Arômes\" value=\"tvpa 30.48(1)\">30.48(1) - Flavours</option><option class=\"translation\" en=\"30.701 - VPPR 2(1) - Advertising to young persons\" fr=\"RPPV 2(1) - LTPV 30.701 - Publicité destinée aux jeunes\" value=\"vppr 2(1)\">30.701 - VPPR 2(1) - Advertising to young persons</option></select></div><div class=\"optionElement container gridElement hidden nohighlight\" id=\"$0_tobaccoNonCompliancecontainer\"><label class=\"translation\" en=\"TVPA Non-Compliance\" for=\"$0_tobaccoNonCompliance\" fr=\"Non-conformité LTPV\">TVPA Non-Compliance</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_tobaccoNonCompliance\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"9.1(1) - Interprovincial sending and delivering\" fr=\"LTPV 9.1(1) - Expédition et livraison interprovinciales\" value=\"tvpa 9.1(1)\">9.1(1) - Interprovincial sending and delivering</option><option class=\"translation\" en=\"9.1(2) - Interprovincial Advertising\" fr=\"LTPV 9.1(2) - Advertising an offer (Expédition et livraison interprovinciales)\" value=\"tvpa 9.1(2)\">9.1(2) - Interprovincial Advertising</option><option class=\"translation\" en=\"20.1(b) - Comparison and prohibited elements\" fr=\"LTPV 20.1(b) - Comparaisons et éléments interdits\" value=\"tvpa 20.1(b)\">20.1(b) - Comparison and prohibited elements</option><option class=\"translation\" en=\"21(1) - Testimonials or endorsements\" fr=\"LTPV 21 -Attestations et témoignages\" value=\"tvpa 21(1)\">21(1) - Testimonials or endorsements</option><option class=\"translation\" en=\"22(1) - Advertising (incl. Lifestyle advertising).\" fr=\"LTPV 22(1) - Publicité\" value=\"tvpa 22(1)\">22(1) - Advertising (incl. Lifestyle advertising).</option><option class=\"translation\" en=\"23.1(1) - Prohibited additives - packaging\" fr=\"LTPV 23.1(1) - Vente interdite - Emballage\" value=\"tvpa 23.1(1)\">23.1(1) - Prohibited additives - packaging</option><option class=\"translation\" en=\"23.3 - Functions and sensory attributes\" fr=\"LTPV 23.3 - Propriétés sensorielles et fonctions\" value=\"tvpa 23.3\">23.3 - Functions and sensory attributes</option><option class=\"translation\" en=\"24(1) - Sponsorship promotion\" fr=\"LTPV 24(1) - Promotion de commandite\" value=\"tvpa 24(1)\">24(1) - Sponsorship promotion</option><option class=\"translation\" en=\"24(2) - Promotional material\" fr=\"LTPV 24(2) - Matériel relatif à la promotion\" value=\"tvpa 24(2)\">24(2) - Promotional material</option><option class=\"translation\" en=\"27 - Brand element - Thing or service\" fr=\"LTPV 27 - Éléments de marque - choses ou services\" value=\"tvpa 27\">27 - Brand element - Thing or service</option><option class=\"translation\" en=\"29 - Sales Promotion\" fr=\"LTPV 29 - Promotion des ventes\" value=\"tvpa 29\">29 - Sales Promotion</option><option class=\"translation\" en=\"23(2) - TPAPLR 10(1) - Drab brown\" fr=' \"RAEEPT 10(1) - LTPV 23  - Couleur normalisée\"' value=\"tpaplr 10(1)\">23(2) - TPAPLR 10(1) - Drab brown</option><option class=\"translation\" en=\"15.3(1) - TPAPLR 30(1)(b) - Brand name on one line\" fr=\"RAEEPT 30(1)(b) - LTPV 15.3 - Taille et style du texte\" value=\"tpaplr 30(1)(b)\">15.3(1) - TPAPLR 30(1)(b) - Brand name on one line</option><option class=\"translation\" en=\"23(2) -  TPAPLR 40 - Primary package slide and shell\" fr=\"RAEEPT 40 - LTPV 23 - Emballages primaires — exigence (paquets à coulisse)\" value=\"tpaplr 40\">23(2) -  TPAPLR 40 - Primary package slide and shell</option><option class=\"translation\" en=\"15(1) - TPAPLR 87(1) - HW - Presence\" fr=\"RAEEPT 87(1) - LTPV 15(1) - AS - Présence\" value=\"tpaplr 87(1)\">15(1) - TPAPLR 87(1) - HW - Presence</option><option class=\"translation\" en=\"15(1) - TPAPLR 88(1) - HW - Source document\" fr=\"RAEEPT 88(1) - LTPV 15(1) - AS - Document source\" value=\"tpaplr 88(1)\">15(1) - TPAPLR 88(1) - HW - Source document</option><option class=\"translation\" en=\"15(1) - TPAPLR 90(2) - HW - Space occupied: 75% of display area\" fr=\"RAEEPT 90(2) - LTPV 15(1) - AS - Surface occupée : 75 % de la surface d’exposition\" value=\"tpaplr 90(2)\">15(1) - TPAPLR 90(2) - HW - Space occupied: 75% of display area</option><option class=\"translation\" en=\"15(1) - TPAPLR 91(1) - HW - Official Languages \" fr=\"RAEEPT 91(1) - LTPV 15(1) - AS - langues officielles\" value=\"tpaplr 91(1)\">15(1) - TPAPLR 91(1) - HW - Official Languages </option></select></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerTriple visible nohighlight\" id=\"$0_flavourContainer\" value=\"undefined\"><div class=\"optionElement container gridElement hidden nohighlight\" id=\"$0_flavourCategorycontainer\"><label class=\"translation\" en=\"Flavour (Schedule 3)\" for=\"$0_flavourCategory\" fr=\"Arôme (Annexe 3)\">Flavour (Schedule 3)</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_flavourCategory\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"Confectionery\" fr=\"Confiserie\" value=\"confectionery\">Confectionery</option><option class=\"translation\" en=\"Dessert\" fr=\"Dessert\" value=\"dessert\">Dessert</option><option class=\"translation\" en=\"Cannabis\" fr=\"Cannabis\" value=\"cannabis\">Cannabis</option><option class=\"translation\" en=\"Soft Drink\" fr=\"Boisson gazeuse\" value=\"softDrink\">Soft Drink</option><option class=\"translation\" en=\"Energy Drink\" fr=\"Boisson énergisante\" value=\"energyDrink\">Energy Drink</option></select></div><div class=\"optionElement container gridElement hidden nohighlight\" id=\"$0_flavourCategory2container\"><label class=\"translation\" en=\"Flavour 2 (Schedule 3)\" for=\"$0_flavourCategory2\" fr=\"Arôme 2 (Annexe 3)\">Flavour 2 (Schedule 3)</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_flavourCategory2\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"(Optional)\" fr=\"(Optionnle)\" value=\"\">(Optional)</option><option class=\"translation\" en=\"Confectionery\" fr=\"Confiserie\" value=\"confectionery\">Confectionery</option><option class=\"translation\" en=\"Dessert\" fr=\"Dessert\" value=\"dessert\">Dessert</option><option class=\"translation\" en=\"Cannabis\" fr=\"Cannabis\" value=\"cannabis\">Cannabis</option><option class=\"translation\" en=\"Soft Drink\" fr=\"Boisson gazeuse\" value=\"softDrink\">Soft Drink</option><option class=\"translation\" en=\"Energy Drink\" fr=\"Boisson énergisante\" value=\"energyDrink\">Energy Drink</option></select></div><div class=\"optionElement container gridElement hidden nohighlight\" id=\"$0_flavourCategory3container\"><label class=\"translation\" en=\"Flavour 3 (Schedule 3)\" for=\"$0_flavourCategory3\" fr=\"Arôme 3 (Annexe 3)\">Flavour 3 (Schedule 3)</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_flavourCategory3\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"(Optional)\" fr=\"(Optionnle)\" value=\"\">(Optional)</option><option class=\"translation\" en=\"Confectionery\" fr=\"Confiserie\" value=\"confectionery\">Confectionery</option><option class=\"translation\" en=\"Dessert\" fr=\"Dessert\" value=\"dessert\">Dessert</option><option class=\"translation\" en=\"Cannabis\" fr=\"Cannabis\" value=\"cannabis\">Cannabis</option><option class=\"translation\" en=\"Soft Drink\" fr=\"Boisson gazeuse\" value=\"softDrink\">Soft Drink</option><option class=\"translation\" en=\"Energy Drink\" fr=\"Boisson énergisante\" value=\"energyDrink\">Energy Drink</option></select></div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerSingle visible nohighlight\" id=\"$0_assessmentCommentsContainer\" value=\"undefined\"><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_assessmentCommentscontainer\"><label class=\"translation\" en=\"Comments\" for=\"$0_assessmentComments\" fr=\"Commentaires\">Comments</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_assessmentComments\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerDouble hidden nohighlight\" id=\"$0_extendedOptions\" value=\"undefined\"><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_referalOptioncontainer\"><div></div><label class=\"translation\" en=\"Referal\" for=\"$0_referalOption\" fr=\"Référence\">Referal</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_referalOption\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_verificationOptioncontainer\"><div></div><label class=\"translation\" en=\"Verification\" for=\"$0_verificationOption\" fr=\"Vérification\">Verification</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_verificationOption\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div></div><div class=\"container gridHeading headingElement hidden nohighlight\" id=\"$0_verifiedHeadercontainer\"><div></div><h2 class=\"headingElement container gridHeading translation\" en=\"Verification\" fr=\"Vérification\">Verification</h2></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerSingle hidden nohighlight\" id=\"$0_verifiedLongInfo\" value=\"undefined\"><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_verifiedScreenshotNamecontainer\"><label class=\"translation\" en=\"Name of Verification Screenshot\" for=\"$0_verifiedScreenshotName\" fr=\"Nom de la capture d'écran de vérification\">Name of Verification Screenshot</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_verifiedScreenshotName\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div></div><div class=\"infoElement container gridElement hidden nohighlight\" id=\"$0_verifiedWherecontainer\"><div class=\"infoSegment translation\" en=\"Where was the non-compliance observed?\" fr=\"Où le non-respect des règles a-t-il été constaté?\" id=\"$0_verifiedWhere\" value=\"undefined\"><div>Where was the non-compliance observed?</div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerQuad hidden nohighlight\" id=\"$0_verifiedWhereInfo\" value=\"undefined\"><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_verifiedWhereLabelcontainer\"><div></div><label class=\"translation\" en=\"NC on Label\" for=\"$0_verifiedWhereLabel\" fr=\"NC sur étiquette\">NC on Label</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_verifiedWhereLabel\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_verifiedWhereImagecontainer\"><div></div><label class=\"translation\" en=\"NC on Image\" for=\"$0_verifiedWhereImage\" fr=\"NC de l'image\">NC on Image</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_verifiedWhereImage\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_verifiedWhereDescriptioncontainer\"><div></div><label class=\"translation\" en=\"NC in Description\" for=\"$0_verifiedWhereDescription\" fr=\"NC à la description\">NC in Description</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_verifiedWhereDescription\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div><div class=\"checkboxElement container gridElement visible nohighlight\" id=\"$0_verifiedWhereOthercontainer\"><div></div><label class=\"translation\" en=\"NC in Menu, Header, Banner etc\" for=\"$0_verifiedWhereOther\" fr=\"NC dans le menu, l'en-tête, la bannière, etc.\">NC in Menu, Header, Banner etc</label><div class=\"checkNode\"><input class=\"checkboxSegment input\" disabled=\"true\" id=\"$0_verifiedWhereOther\" onchange=\"FORMAPP.update(this);\" type=\"checkbox\" value=\"false\"/></div></div></div><div class=\"containerSegment container gridContainerElement gridContainer formContainerDouble hidden nohighlight\" id=\"$0_referalContainer\" value=\"undefined\"><div class=\"container gridHeading headingElement visible nohighlight\" id=\"$0_referalHeadercontainer\"><div></div><h2 class=\"headingElement container gridHeading translation\" en=\"Referal\" fr=\"Référence\">Referal</h2></div><div class=\"optionElement container gridElement visible nohighlight\" id=\"$0_referalCriteriacontainer\"><label class=\"translation\" en=\"Criteria\" for=\"$0_referalCriteria\" fr=\"Critères\">Criteria</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_referalCriteria\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"On product NC\" fr=\"En cas de non-conformité du produit\" value=\"onProductNC\">On product NC</option><option class=\"translation\" en=\"Lack of cooperation from RP\" fr=\" Manque de coopération de la part de la partie réglementée\" value=\"LackOfCooperationFromRP\">Lack of cooperation from RP</option><option class=\"translation\" en=\"Deemed high priority\" fr=\"Considéré comme hautement prioritaire\" value=\"DeemedHighPriority\">Deemed high priority</option></select></div><div class=\"optionElement container gridElement visible nohighlight\" id=\"$0_referedTocontainer\"><label class=\"translation\" en=\"Refered To\" for=\"$0_referedTo\" fr=\"Envoyé à\">Refered To</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_referedTo\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"Tobacco Team\" fr=\"Équipe du tabac\" value=\"tobaccoTeam\">Tobacco Team</option><option class=\"translation\" en=\"Vaping Team\" fr=\"Équipe de vapotage\" value=\"vapingTeam\">Vaping Team</option></select></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_dateReferedcontainer\"><label class=\"translation\" en=\"Date (YYYY-MM-DD)\" for=\"$0_dateRefered\" fr=\"Date (AAAA-MM-JJ)\">Date (YYYY-MM-DD)</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_dateRefered\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div><div class=\"textElement container gridElement visible nohighlight\" id=\"$0_referalCommentscontainer\"><label class=\"translation\" en=\"Comments\" for=\"$0_referalComments\" fr=\"Commentaires\">Comments</label><input class=\"textSegment input\" disabled=\"true\" id=\"$0_referalComments\" onchange=\"FORMAPP.update(this);\" type=\"text\" value=\"\"/><div></div></div></div><div class=\"optionElement container gridElement hidden nohighlight\" id=\"$0_actioncontainer\"><label class=\"translation\" en=\"Action\" for=\"$0_action\" fr=\"Action\">Action</label><select class=\"optionSegment input\" disabled=\"true\" id=\"$0_action\" onchange=\"FORMAPP.update(this);\" value=\"\"><option class=\"translation\" en=\"Select\" fr=\"Choisir\" value=\"\">Select</option><option class=\"translation\" en=\"No Action\" fr=\"Aucune action\" value=\"noAction\">No Action</option><option class=\"translation\" en=\"Compliance Promotion\" fr=\"Promotion de la conformité\" value=\"compliancePromotion\">Compliance Promotion</option><option class=\"translation\" en=\"Warning Letter\" fr=\"Lettre d'avertissement\" value=\"warningLetter\">Warning Letter</option></select></div><div class=\"containerSegment container gridContainerElement gridContainer centering visible nohighlight\" id=\"$0_deleteWrapper\" value=\"undefined\"><button class=\"translation buttonElement smallBoldButtonText visible nohighlight\" disabled=\"true\" en=\"Duplicate\" fr=\"Dupliquer\" id=\"$0_duplicate\" onclick='FORMAPP.passDataToCallback(\"duplicateAssessment\", \"$0_duplicate\")' value=\"undefined\">Duplicate</button><button class=\"translation buttonElement smallBoldButtonText visible nohighlight\" disabled=\"true\" en=\"Delete\" fr=\"Effacer\" id=\"$0_delete\" onclick='FORMAPP.passDataToCallback(\"hideAssessment\", \"$0_delete\")' value=\"undefined\">Delete</button></div></div>"
+	},
+
+	"ONLINE_2024": {
+		"saveData": {
+			"$0_assessmentHeading": {
+				"name": "$0_assessmentHeading",
+				"style": "subheading",
+				"type": "heading"
+			},
+			"$0_assessment_vaping": {
+				"name": "$0_assessment_vaping",
+				"type": "checkbox",
+				"not": [
+					"$0_assessment_tobacco"
+				],
+				"callback": "passDataToCallback",
+				"args": [
+					"sanitizeAssessment",
+					[
+						"selfid"
+					]
+				],
+				"value": true,
+				"reset": true,
+				"revisions": []
+			},
+			"$0_null": {
+				"name": "$0_null",
+				"type": "null"
+			},
+			"$0_assessment_tobacco": {
+				"name": "$0_assessment_tobacco",
+				"type": "checkbox",
+				"not": [
+					"$0_assessment_vaping"
+				],
+				"callback": "passDataToCallback",
+				"args": [
+					"sanitizeAssessment",
+					[
+						"selfid"
+					]
+				],
+				"value": false,
+				"reset": true,
+				"revisions": []
+			},
+			"$0_assessmentTypeContainer": {
+				"name": "$0_assessmentTypeContainer",
+				"elements": [
+					"$0_assessment_vaping",
+					"$0_null",
+					"$0_assessment_tobacco"
+				],
+				"type": "container",
+				"style": "formContainerTriple"
+			},
+			"$0_p4_representationVP": {
+				"name": "$0_p4_representationVP",
+				"type": "checkbox",
+				"requires": [
+					"$0_assessment_vaping"
+				],
+				"hovers": [
+					"p4_representationVPHover"
+				],
+				"value": false,
+				"reset": true,
+				"revisions": []
+			},
+			"$0_p4_representationTP": {
+				"name": "$0_p4_representationTP",
+				"type": "checkbox",
+				"requires": [
+					"$0_assessment_tobacco"
+				],
+				"hovers": [
+					"p4_representationVPHover"
+				],
+				"value": false,
+				"reset": true,
+				"revisions": [],
+				"hidden": true
+			},
+			"$0_assessment_brandname": {
+				"name": "$0_assessment_brandname",
+				"type": "text",
+				"required": true,
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessment_manufacturer": {
+				"name": "$0_assessment_manufacturer",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessment_concentrations": {
+				"name": "$0_assessment_concentrations",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessment_volume": {
+				"name": "$0_assessment_volume",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessment_otherInfo": {
+				"name": "$0_assessment_otherInfo",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessment_urlFound": {
+				"name": "$0_assessment_urlFound",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_productInfo": {
+				"name": "$0_productInfo",
+				"elements": [
+					"$0_assessment_brandname",
+					"$0_assessment_manufacturer",
+					"$0_assessment_concentrations",
+					"$0_assessment_volume",
+					"$0_assessment_otherInfo",
+					"$0_assessment_urlFound"
+				],
+				"type": "container",
+				"style": "formContainerTriple"
+			},
+			"$0_assessment_screenshotName": {
+				"name": "$0_assessment_screenshotName",
+				"type": "text",
+				"reset": true,
+				"value": "",
+				"revisions": []
+			},
+			"$0_assessmentHeadings": {
+				"name": "$0_assessmentHeadings",
+				"type": "TCIMSAssessmentHeading"
+			},
+			"$0_tvpa 30.1": {
+				"name": "$0_tvpa 30.1",
+				"act": "30.1",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 30.1"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 30.2": {
+				"name": "$0_tvpa 30.2",
+				"act": "30.2",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 30.2"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 30.21(1)": {
+				"name": "$0_tvpa 30.21(1)",
+				"act": "30.21(1)",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 30.21"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 30.48(1)": {
+				"name": "$0_tvpa 30.48(1)",
+				"act": "30.48(1)",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 30.48(1)"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_ncvpr 5": {
+				"name": "$0_ncvpr 5",
+				"act": "30.7",
+				"type": "TCIMSAssessment",
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_vppr 2(1)": {
+				"name": "$0_vppr 2(1)",
+				"act": "30.701",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 30.701"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_p4SectionContainerVP": {
+				"name": "$0_p4SectionContainerVP",
+				"style": "relative dontBreak",
+				"requires": [
+					"$0_assessment_vaping"
+				],
+				"elements": [
+					"$0_tvpa 30.1",
+					"$0_tvpa 30.2",
+					"$0_tvpa 30.21(1)",
+					"$0_tvpa 30.48(1)",
+					"$0_ncvpr 5",
+					"$0_vppr 2(1)"
+				],
+				"type": "container"
+			},
+			"$0_tvpa 9.1(1)": {
+				"name": "$0_tvpa 9.1(1)",
+				"act": "9.1(1)",
+				"type": "TCIMSAssessment",
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 9.1(2)": {
+				"name": "$0_tvpa 9.1(2)",
+				"act": "9.1(2)",
+				"type": "TCIMSAssessment",
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 21": {
+				"name": "$0_tvpa 21",
+				"act": "21",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 21"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 22(1)": {
+				"name": "$0_tvpa 22(1)",
+				"act": "22",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 22"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 23(2)": {
+				"name": "$0_tvpa 23(2)",
+				"act": "23(2)",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 23(2)"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 27(a)": {
+				"name": "$0_tvpa 27(a)",
+				"act": "27",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 27"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 27(b)": {
+				"name": "$0_tvpa 27(b)",
+				"act": "27",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 27"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 27(c)": {
+				"name": "$0_tvpa 27(c)",
+				"act": "27",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 27"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 29(a)": {
+				"name": "$0_tvpa 29(a)",
+				"act": "29",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 29"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 29(b)": {
+				"name": "$0_tvpa 29(b)",
+				"act": "29",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 97"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tvpa 29(c)": {
+				"name": "$0_tvpa 29(c)",
+				"act": "29",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tvpa 97"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tpaplr 10(1)": {
+				"name": "$0_tpaplr 10(1)",
+				"act": "23",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tpaplr 10(1)"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tpaplr 30(1)(b)": {
+				"name": "$0_tpaplr 30(1)(b)",
+				"act": "23",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tpaplr 30(1)"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tpaplr 40": {
+				"name": "$0_tpaplr 40",
+				"act": "23",
+				"type": "TCIMSAssessment",
+				"sections": [
+					"tpaplr 40"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_tpaplr 87(1)": {
+				"name": "$0_tpaplr 87(1)",
+				"act": "23",
+				"type": "TCIMSAssessment",
+				"section": [
+					"tpaplr 87(1)"
+				],
+				"value": "notAssessed",
+				"comments": "",
+				"reset": true,
+				"revisions": []
+			},
+			"$0_p4SectionContainerTP": {
+				"name": "$0_p4SectionContainerTP",
+				"style": "relative dontBreak",
+				"requires": [
+					"$0_assessment_tobacco"
+				],
+				"elements": [
+					"$0_tvpa 9.1(1)",
+					"$0_tvpa 9.1(2)",
+					"$0_tvpa 21",
+					"$0_tvpa 22(1)",
+					"$0_tvpa 23(2)",
+					"$0_tvpa 27(a)",
+					"$0_tvpa 27(b)",
+					"$0_tvpa 27(c)",
+					"$0_tvpa 29(a)",
+					"$0_tvpa 29(b)",
+					"$0_tvpa 29(c)",
+					"$0_tpaplr 10(1)",
+					"$0_tpaplr 30(1)(b)",
+					"$0_tpaplr 40",
+					"$0_tpaplr 87(1)"
+				],
+				"type": "container",
+				"hidden": true
+			},
+			"$0_sectionToAddVP": {
+				"type": "text",
+				"autocomplete": [
+					"act"
+				],
+				"nolabel": "true",
+				"style": "searchbar",
+				"value": "",
+				"name": "$0_sectionToAddVP",
+				"revisions": []
+			},
+			"$0_addSectionVP": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"addSection",
+					[
+						"selfid",
+						"vp"
+					]
+				],
+				"name": "$0_addSectionVP"
+			},
+			"$0_addSectionWrapperVP": {
+				"type": "container",
+				"elements": [
+					"$0_sectionToAddVP",
+					"$0_addSectionVP"
+				],
+				"style": "centering",
+				"requires": [
+					"$0_assessment_vaping"
+				],
+				"name": "$0_addSectionWrapperVP"
+			},
+			"$0_sectionToAddTP": {
+				"type": "text",
+				"autocomplete": [
+					"act",
+					"tpaplr"
+				],
+				"nolabel": "true",
+				"style": "searchbar",
+				"value": "",
+				"name": "$0_sectionToAddTP",
+				"revisions": []
+			},
+			"$0_addSectionTP": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"addSection",
+					[
+						"selfid",
+						"tp"
+					]
+				],
+				"name": "$0_addSectionTP"
+			},
+			"$0_addSectionWrapperTP": {
+				"type": "container",
+				"elements": [
+					"$0_sectionToAddTP",
+					"$0_addSectionTP"
+				],
+				"style": "centering",
+				"requires": [
+					"$0_assessment_tobacco"
+				],
+				"name": "$0_addSectionWrapperTP",
+				"hidden": true
+			},
+			"$0_duplicate": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"duplicateAssessment",
+					[
+						"selfid"
+					]
+				],
+				"name": "$0_duplicate"
+			},
+			"$0_delete": {
+				"type": "button",
+				"action": "passDataToCallback",
+				"style": "smallBoldButtonText",
+				"args": [
+					"hideAssessment",
+					[
+						"selfid"
+					]
+				],
+				"name": "$0_delete"
+			},
+			"$0_deleteWrapper": {
+				"type": "container",
+				"elements": [
+					"$0_duplicate",
+					"$0_delete"
+				],
+				"style": "centering",
+				"name": "$0_deleteWrapper"
+			},
+			"$0_assessment": {
+				"name": "$0_assessment",
+				"elements": [
+					"$0_assessmentHeading",
+					"$0_assessmentTypeContainer",
+					"$0_p4_representationVP",
+					"$0_p4_representationTP",
+					"$0_productInfo",
+					"$0_assessment_screenshotName",
+					"$0_assessmentHeadings",
+					"$0_p4SectionContainerVP",
+					"$0_p4SectionContainerTP",
+					"$0_addSectionWrapperVP",
+					"$0_addSectionWrapperTP",
+					"$0_deleteWrapper"
+				],
+				"type": "container",
+				"style": "assessment dontBreak"
+			}
+		},
+		"html_string": "<div id=\"$0_assessment\" class=\"containerSegment container gridContainerElement gridContainer assessment dontBreak visible nohighlight\" value=\"undefined\"><div id=\"$0_assessmentHeadingcontainer\" class=\"container gridHeading headingElement subheading visible nohighlight\"><div></div><h2 class=\"headingElement container gridHeading translation\" en=\" Assessment\" fr=\" Évaluation\"> Assessment</h2></div><div id=\"$0_assessmentTypeContainer\" class=\"containerSegment container gridContainerElement gridContainer formContainerTriple visible nohighlight\" value=\"undefined\"><div id=\"$0_assessment_vapingcontainer\" class=\"checkboxElement container gridElement visible nohighlight\"><div></div><label en=\"Vaping\" fr=\"Vapotage\" class=\"translation\" for=\"$0_assessment_vaping\">Vaping</label><div class=\"checkNode\"><input type=\"checkbox\" class=\"checkboxSegment input\" id=\"$0_assessment_vaping\" onchange=\"FORMAPP.passDataToCallback(&quot;sanitizeAssessment&quot;, &quot;$0_assessment_vaping&quot;)\" value=\"true\" checked=\"true\" disabled=\"true\"></div></div><div class=\"nullElement container gridElement\"></div><div id=\"$0_assessment_tobaccocontainer\" class=\"checkboxElement container gridElement visible nohighlight\"><div></div><label en=\"Tobacco\" fr=\"Tabac\" class=\"translation\" for=\"$0_assessment_tobacco\">Tobacco</label><div class=\"checkNode\"><input type=\"checkbox\" class=\"checkboxSegment input\" id=\"$0_assessment_tobacco\" onchange=\"FORMAPP.passDataToCallback(&quot;sanitizeAssessment&quot;, &quot;$0_assessment_tobacco&quot;)\" value=\"false\" disabled=\"true\"></div></div></div><div id=\"$0_p4_representationVPcontainer\" class=\"checkboxElement container gridElement visible nohighlight\"><label en=\"Is this a presentation of a vaping product or related brand element?\" fr=\"S'agit-il d'une présentation d'un produit de vapotage ou élément de marque associé ?\" class=\"translation\" for=\"$0_p4_representationVP\">Is this a presentation of a vaping product or related brand element?</label><div class=\"checkNode\"><input type=\"checkbox\" class=\"checkboxSegment input\" id=\"$0_p4_representationVP\" onchange=\"FORMAPP.update(this);\" value=\"false\" disabled=\"true\"></div></div><div id=\"$0_p4_representationTPcontainer\" class=\"checkboxElement container gridElement hidden nohighlight\"><label en=\"Is this a presentation of a tobacco product or related brand element?\" fr=\"S'agit-il d'une présentation d'un produit du tabac ou élément de marque associé?\" class=\"translation\" for=\"$0_p4_representationTP\">Is this a presentation of a tobacco product or related brand element?</label><div class=\"checkNode\"><input type=\"checkbox\" class=\"checkboxSegment input\" id=\"$0_p4_representationTP\" onchange=\"FORMAPP.update(this);\" value=\"false\" disabled=\"true\"></div></div><div id=\"$0_productInfo\" class=\"containerSegment container gridContainerElement gridContainer formContainerTriple visible nohighlight\" value=\"undefined\"><div id=\"$0_assessment_brandnamecontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Brand Name\" fr=\"Marque\" class=\"translation\" for=\"$0_assessment_brandname\">Brand Name</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_brandname\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessment_manufacturercontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Manufacturer\" fr=\"Fabricant\" class=\"translation\" for=\"$0_assessment_manufacturer\">Manufacturer</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_manufacturer\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessment_concentrationscontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Concentrations/Sizes\" fr=\"Concentrations/tailles\" class=\"translation\" for=\"$0_assessment_concentrations\">Concentrations/Sizes</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_concentrations\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessment_volumecontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Net Quantity\" fr=\"Quantité nette\" class=\"translation\" for=\"$0_assessment_volume\">Net Quantity</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_volume\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessment_otherInfocontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Other Information\" fr=\"Autre Information\" class=\"translation\" for=\"$0_assessment_otherInfo\">Other Information</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_otherInfo\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessment_urlFoundcontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"URL where product was found\" fr=\"URL où le produit a été trouvé\" class=\"translation\" for=\"$0_assessment_urlFound\">URL where product was found</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_urlFound\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div></div><div id=\"$0_assessment_screenshotNamecontainer\" class=\"textElement container gridElement visible nohighlight\"><label en=\"Name of Screenshot\" fr=\"Nom de la capture d'écran\" class=\"translation\" for=\"$0_assessment_screenshotName\">Name of Screenshot</label><input type=\"text\" class=\"textSegment input\" id=\"$0_assessment_screenshotName\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><div id=\"$0_assessmentHeadingscontainer\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><b en=\"Section\" fr=\"Article\" class=\"translation section centered\">Section</b><b en=\"Act Section\" fr=\"Article Loi\" class=\"translation centered\">Act Section</b><b en=\"No Evidence of Non-Compliance\" fr=\"Aucune  preuve de non-conformité\" class=\"translation centered\">No Evidence of Non-Compliance</b><b en=\"Non-Compliant\" fr=\"Non-conformité\" class=\"translation centered\">Non-Compliant</b><b en=\"Not Assessed\" fr=\"Non-évalué\" class=\"translation centered\">Not Assessed</b><b en=\"Comment\" fr=\"Commentaires\" class=\"translation centered\">Comment</b></div><div id=\"$0_p4SectionContainerVP\" class=\"containerSegment container gridContainerElement gridContainer relative dontBreak visible nohighlight\" value=\"undefined\"><div id=\"$0_tvpa 30.1container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 30.1\" fr=\"TVPA 30.1\" class=\"translation\" style=\"text-align: right;\">TVPA 30.1</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.1\" fr=\"30.1\" class=\"translation\">30.1</div></div><label for=\"$0_tvpa 30.1compliant\"><input type=\"radio\" name=\"$0_tvpa 30.1\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.1compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.1notCompliant\"><input type=\"radio\" name=\"$0_tvpa 30.1\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.1notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.1notAssessed\"><input type=\"radio\" name=\"$0_tvpa 30.1\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.1notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 30.1\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div><div id=\"$0_tvpa 30.2container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 30.2\" fr=\"TVPA 30.2\" class=\"translation\" style=\"text-align: right;\">TVPA 30.2</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.2\" fr=\"30.2\" class=\"translation\">30.2</div></div><label for=\"$0_tvpa 30.2compliant\"><input type=\"radio\" name=\"$0_tvpa 30.2\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.2compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.2notCompliant\"><input type=\"radio\" name=\"$0_tvpa 30.2\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.2notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.2notAssessed\"><input type=\"radio\" name=\"$0_tvpa 30.2\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.2notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 30.2\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div><div id=\"$0_tvpa 30.21(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 30.21(1)\" fr=\"TVPA 30.21(1)\" class=\"translation\" style=\"text-align: right;\">TVPA 30.21(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.21(1)\" fr=\"30.21(1)\" class=\"translation\">30.21(1)</div></div><label for=\"$0_tvpa 30.21(1)compliant\"><input type=\"radio\" name=\"$0_tvpa 30.21(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.21(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.21(1)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 30.21(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.21(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.21(1)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 30.21(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.21(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 30.21(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div><div id=\"$0_tvpa 30.48(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 30.48(1)\" fr=\"TVPA 30.48(1)\" class=\"translation\" style=\"text-align: right;\">TVPA 30.48(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.48(1)\" fr=\"30.48(1)\" class=\"translation\">30.48(1)</div></div><label for=\"$0_tvpa 30.48(1)compliant\"><input type=\"radio\" name=\"$0_tvpa 30.48(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.48(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.48(1)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 30.48(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.48(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 30.48(1)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 30.48(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 30.48(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 30.48(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div><div id=\"$0_ncvpr 5container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"NCVPR 5\" fr=\"NCVPR 5\" class=\"translation\" style=\"text-align: right;\">NCVPR 5</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.7\" fr=\"30.7\" class=\"translation\">30.7</div></div><label for=\"$0_ncvpr 5compliant\"><input type=\"radio\" name=\"$0_ncvpr 5\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_ncvpr 5compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_ncvpr 5notCompliant\"><input type=\"radio\" name=\"$0_ncvpr 5\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_ncvpr 5notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_ncvpr 5notAssessed\"><input type=\"radio\" name=\"$0_ncvpr 5\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_ncvpr 5notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_ncvpr 5\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div><div id=\"$0_vppr 2(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"VPPR 2(1)\" fr=\"VPPR 2(1)\" class=\"translation\" style=\"text-align: right;\">VPPR 2(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"30.701\" fr=\"30.701\" class=\"translation\">30.701</div></div><label for=\"$0_vppr 2(1)compliant\"><input type=\"radio\" name=\"$0_vppr 2(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_vppr 2(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_vppr 2(1)notCompliant\"><input type=\"radio\" name=\"$0_vppr 2(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_vppr 2(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_vppr 2(1)notAssessed\"><input type=\"radio\" name=\"$0_vppr 2(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_vppr 2(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_vppr 2(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 37px;\"></textarea></div></div><div id=\"$0_p4SectionContainerTP\" class=\"containerSegment container gridContainerElement gridContainer relative dontBreak hidden nohighlight\" value=\"undefined\"><div id=\"$0_tvpa 9.1(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 9.1(1)\" fr=\"TVPA 9.1(1)\" class=\"translation\" style=\"text-align: right;\">TVPA 9.1(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"9.1(1)\" fr=\"9.1(1)\" class=\"translation\">9.1(1)</div></div><label for=\"$0_tvpa 9.1(1)compliant\"><input type=\"radio\" name=\"$0_tvpa 9.1(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 9.1(1)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 9.1(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 9.1(1)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 9.1(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 9.1(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 9.1(2)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 9.1(2)\" fr=\"TVPA 9.1(2)\" class=\"translation\" style=\"text-align: right;\">TVPA 9.1(2)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"9.1(2)\" fr=\"9.1(2)\" class=\"translation\">9.1(2)</div></div><label for=\"$0_tvpa 9.1(2)compliant\"><input type=\"radio\" name=\"$0_tvpa 9.1(2)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(2)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 9.1(2)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 9.1(2)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(2)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 9.1(2)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 9.1(2)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 9.1(2)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 9.1(2)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 21container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 21\" fr=\"TVPA 21\" class=\"translation\" style=\"text-align: right;\">TVPA 21</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"21\" fr=\"21\" class=\"translation\">21</div></div><label for=\"$0_tvpa 21compliant\"><input type=\"radio\" name=\"$0_tvpa 21\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 21compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 21notCompliant\"><input type=\"radio\" name=\"$0_tvpa 21\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 21notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 21notAssessed\"><input type=\"radio\" name=\"$0_tvpa 21\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 21notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 21\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 22(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 22(1)\" fr=\"TVPA 22(1)\" class=\"translation\" style=\"text-align: right;\">TVPA 22(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"22\" fr=\"22\" class=\"translation\">22</div></div><label for=\"$0_tvpa 22(1)compliant\"><input type=\"radio\" name=\"$0_tvpa 22(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 22(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 22(1)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 22(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 22(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 22(1)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 22(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 22(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 22(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 23(2)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 23(2)\" fr=\"TVPA 23(2)\" class=\"translation\" style=\"text-align: right;\">TVPA 23(2)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"23(2)\" fr=\"23(2)\" class=\"translation\">23(2)</div></div><label for=\"$0_tvpa 23(2)compliant\"><input type=\"radio\" name=\"$0_tvpa 23(2)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 23(2)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 23(2)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 23(2)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 23(2)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 23(2)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 23(2)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 23(2)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 23(2)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 27(a)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 27(A)\" fr=\"TVPA 27(A)\" class=\"translation\" style=\"text-align: right;\">TVPA 27(A)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"27\" fr=\"27\" class=\"translation\">27</div></div><label for=\"$0_tvpa 27(a)compliant\"><input type=\"radio\" name=\"$0_tvpa 27(a)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(a)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(a)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 27(a)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(a)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(a)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 27(a)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(a)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 27(a)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 27(b)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 27(B)\" fr=\"TVPA 27(B)\" class=\"translation\" style=\"text-align: right;\">TVPA 27(B)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"27\" fr=\"27\" class=\"translation\">27</div></div><label for=\"$0_tvpa 27(b)compliant\"><input type=\"radio\" name=\"$0_tvpa 27(b)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(b)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(b)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 27(b)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(b)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(b)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 27(b)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(b)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 27(b)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 27(c)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 27(C)\" fr=\"TVPA 27(C)\" class=\"translation\" style=\"text-align: right;\">TVPA 27(C)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"27\" fr=\"27\" class=\"translation\">27</div></div><label for=\"$0_tvpa 27(c)compliant\"><input type=\"radio\" name=\"$0_tvpa 27(c)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(c)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(c)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 27(c)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(c)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 27(c)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 27(c)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 27(c)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 27(c)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 29(a)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 29(A)\" fr=\"TVPA 29(A)\" class=\"translation\" style=\"text-align: right;\">TVPA 29(A)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"29\" fr=\"29\" class=\"translation\">29</div></div><label for=\"$0_tvpa 29(a)compliant\"><input type=\"radio\" name=\"$0_tvpa 29(a)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(a)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(a)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 29(a)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(a)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(a)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 29(a)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(a)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 29(a)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 29(b)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 29(B)\" fr=\"TVPA 29(B)\" class=\"translation\" style=\"text-align: right;\">TVPA 29(B)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"29\" fr=\"29\" class=\"translation\">29</div></div><label for=\"$0_tvpa 29(b)compliant\"><input type=\"radio\" name=\"$0_tvpa 29(b)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(b)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(b)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 29(b)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(b)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(b)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 29(b)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(b)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 29(b)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tvpa 29(c)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TVPA 29(C)\" fr=\"TVPA 29(C)\" class=\"translation\" style=\"text-align: right;\">TVPA 29(C)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"29\" fr=\"29\" class=\"translation\">29</div></div><label for=\"$0_tvpa 29(c)compliant\"><input type=\"radio\" name=\"$0_tvpa 29(c)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(c)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(c)notCompliant\"><input type=\"radio\" name=\"$0_tvpa 29(c)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(c)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tvpa 29(c)notAssessed\"><input type=\"radio\" name=\"$0_tvpa 29(c)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tvpa 29(c)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tvpa 29(c)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tpaplr 10(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TPAPLR 10(1)\" fr=\"TPAPLR 10(1)\" class=\"translation\" style=\"text-align: right;\">TPAPLR 10(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"23\" fr=\"23\" class=\"translation\">23</div></div><label for=\"$0_tpaplr 10(1)compliant\"><input type=\"radio\" name=\"$0_tpaplr 10(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 10(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 10(1)notCompliant\"><input type=\"radio\" name=\"$0_tpaplr 10(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 10(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 10(1)notAssessed\"><input type=\"radio\" name=\"$0_tpaplr 10(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 10(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tpaplr 10(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tpaplr 30(1)(b)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TPAPLR 30(1)(B)\" fr=\"TPAPLR 30(1)(B)\" class=\"translation\" style=\"text-align: right;\">TPAPLR 30(1)(B)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"23\" fr=\"23\" class=\"translation\">23</div></div><label for=\"$0_tpaplr 30(1)(b)compliant\"><input type=\"radio\" name=\"$0_tpaplr 30(1)(b)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 30(1)(b)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 30(1)(b)notCompliant\"><input type=\"radio\" name=\"$0_tpaplr 30(1)(b)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 30(1)(b)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 30(1)(b)notAssessed\"><input type=\"radio\" name=\"$0_tpaplr 30(1)(b)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 30(1)(b)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tpaplr 30(1)(b)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tpaplr 40container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TPAPLR 40\" fr=\"TPAPLR 40\" class=\"translation\" style=\"text-align: right;\">TPAPLR 40</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"23\" fr=\"23\" class=\"translation\">23</div></div><label for=\"$0_tpaplr 40compliant\"><input type=\"radio\" name=\"$0_tpaplr 40\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 40compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 40notCompliant\"><input type=\"radio\" name=\"$0_tpaplr 40\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 40notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 40notAssessed\"><input type=\"radio\" name=\"$0_tpaplr 40\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 40notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tpaplr 40\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div><div id=\"$0_tpaplr 87(1)container\" class=\"TCIMSAssessmentContainer container gridElement visible nohighlight\"><div class=\"TCIMSAssessmentSection section\"><b en=\"TPAPLR 87(1)\" fr=\"TPAPLR 87(1)\" class=\"translation\" style=\"text-align: right;\">TPAPLR 87(1)</b></div><div class=\"TCIMSAssessmentSection act\"><div en=\"23\" fr=\"23\" class=\"translation\">23</div></div><label for=\"$0_tpaplr 87(1)compliant\"><input type=\"radio\" name=\"$0_tpaplr 87(1)\" value=\"compliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 87(1)compliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 87(1)notCompliant\"><input type=\"radio\" name=\"$0_tpaplr 87(1)\" value=\"notCompliant\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 87(1)notCompliant\" onchange=\"FORMAPP.update(this);\" disabled=\"true\"></label><label for=\"$0_tpaplr 87(1)notAssessed\"><input type=\"radio\" name=\"$0_tpaplr 87(1)\" value=\"notAssessed\" class=\"TCIMSAssessment input centered\" id=\"$0_tpaplr 87(1)notAssessed\" onchange=\"FORMAPP.update(this);\" checked=\"true\" disabled=\"true\"></label><textarea class=\"TCIMSAssessmentComment input\" id=\"$0_tpaplr 87(1)\" onchange=\"FORMAPP.update(this);\" disabled=\"true\" style=\"height: 2px;\"></textarea></div></div><div id=\"$0_addSectionWrapperVP\" class=\"containerSegment container gridContainerElement gridContainer centering visible nohighlight\" value=\"undefined\"><div id=\"$0_sectionToAddVPcontainer\" class=\"textElement container gridElement searchbar visible nohighlight\"><input type=\"text\" class=\"textSegment input\" id=\"$0_sectionToAddVP\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><button en=\"Add section\" fr=\"Ajouter une section\" class=\"translation buttonElement smallBoldButtonText visible nohighlight\" id=\"$0_addSectionVP\" onclick=\"FORMAPP.passDataToCallback(&quot;addSection&quot;, &quot;$0_addSectionVP,vp&quot;)\" value=\"undefined\" disabled=\"true\">Add section</button></div><div id=\"$0_addSectionWrapperTP\" class=\"containerSegment container gridContainerElement gridContainer centering hidden nohighlight\" value=\"undefined\"><div id=\"$0_sectionToAddTPcontainer\" class=\"textElement container gridElement searchbar visible nohighlight\"><input type=\"text\" class=\"textSegment input\" id=\"$0_sectionToAddTP\" onchange=\"FORMAPP.update(this);\" value=\"\" disabled=\"true\"><div></div></div><button en=\"Add section\" fr=\"Ajouter une section\" class=\"translation buttonElement smallBoldButtonText visible nohighlight\" id=\"$0_addSectionTP\" onclick=\"FORMAPP.passDataToCallback(&quot;addSection&quot;, &quot;$0_addSectionTP,tp&quot;)\" value=\"undefined\" disabled=\"true\">Add section</button></div><div id=\"$0_deleteWrapper\" class=\"containerSegment container gridContainerElement gridContainer centering visible nohighlight\" value=\"undefined\"><button en=\"Duplicate\" fr=\"Dupliquer\" class=\"translation buttonElement smallBoldButtonText visible nohighlight\" id=\"$0_duplicate\" onclick=\"FORMAPP.passDataToCallback(&quot;duplicateAssessment&quot;, &quot;$0_duplicate&quot;)\" value=\"undefined\" disabled=\"true\">Duplicate</button><button en=\"Delete\" fr=\"Effacer\" class=\"translation buttonElement smallBoldButtonText visible nohighlight\" id=\"$0_delete\" onclick=\"FORMAPP.passDataToCallback(&quot;hideAssessment&quot;, &quot;$0_delete&quot;)\" value=\"undefined\" disabled=\"true\">Delete</button></div></div>"
+	}
+
+}
